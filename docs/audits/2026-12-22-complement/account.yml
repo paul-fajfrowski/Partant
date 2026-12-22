@@ -1,0 +1,46 @@
+- generic [ref=f1e5]:
+  - generic [ref=f1e56]:
+    - generic [ref=f1e57]: partant
+    - heading "Bonjour, Alex." [level=1] [ref=f1e58]
+    - generic [ref=f1e59]: Vos envies évoluent. Partant aussi.
+    - generic [ref=f1e60]: MES ÉCHANGES
+    - button "Mes messages" [ref=f1e61] [cursor=pointer]
+    - button "Mes notifications" [ref=f1e69] [cursor=pointer]:
+      - generic [ref=f1e73]:
+        - generic [ref=f1e74]: Mes notifications
+        - generic [ref=f1e75]: 2 nouvelles
+    - generic [ref=f1e78]: MES PRÉFÉRENCES
+    - generic [ref=f1e79]:
+      - generic [ref=f1e80]: VOTRE POINT DE DÉPART
+      - heading "Me remettre en forme" [level=1] [ref=f1e81]
+      - generic [ref=f1e82]: Toutes les pratiques · Paris 11e Jusqu’à 80 € · 10 km
+      - button "Ajuster mes préférences" [ref=f1e83] [cursor=pointer]
+    - button "Mes alertes de disponibilité" [ref=f1e85] [cursor=pointer]:
+      - generic [ref=f1e90]:
+        - generic [ref=f1e91]: Mes alertes de disponibilité
+        - generic [ref=f1e92]: Les créneaux que vous souhaitez retrouver
+    - button "Compte & notifications" [ref=f1e95] [cursor=pointer]:
+      - generic [ref=f1e100]:
+        - generic [ref=f1e101]: Compte & notifications
+        - generic [ref=f1e102]: Coordonnées et préférences de notification
+    - generic [ref=f1e105]: AIDE & CONFIANCE
+    - button "Aide & mes demandes" [ref=f1e106] [cursor=pointer]:
+      - generic [ref=f1e110]:
+        - generic [ref=f1e111]: Aide & mes demandes
+        - generic [ref=f1e112]: Une question, un imprévu ou une annulation
+    - button "Confidentialité" [ref=f1e115] [cursor=pointer]:
+      - generic [ref=f1e120]:
+        - generic [ref=f1e121]: Confidentialité
+        - generic [ref=f1e122]: Mes données et mes choix
+    - button "Confiance & sécurité" [ref=f1e125] [cursor=pointer]
+    - button "Passer côté coach" [ref=f1e135] [cursor=pointer]:
+      - generic [ref=f1e140]:
+        - generic [ref=f1e141]: Passer côté coach
+        - generic [ref=f1e142]: Accéder à votre activité professionnelle
+    - button "Me déconnecter" [ref=f1e145] [cursor=pointer]
+    - button "À propos de ce prototype" [ref=f1e147] [cursor=pointer]
+  - tablist "Navigation client" [ref=f1e149]:
+    - tab "Explorer" [ref=f1e150] [cursor=pointer]
+    - tab "Favoris" [ref=f1e155] [cursor=pointer]
+    - tab "Séances" [ref=f1e159] [cursor=pointer]
+    - tab "Mon espace" [ref=f1e164] [cursor=pointer]

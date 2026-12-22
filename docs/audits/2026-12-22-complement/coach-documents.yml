@@ -1,0 +1,101 @@
+- generic [ref=f1e196]:
+  - navigation "Navigation principale" [ref=f1e197]:
+    - generic [ref=f1e198]:
+      - generic [ref=f1e199]: partant
+      - generic [ref=f1e200]: Espace coach
+    - generic [ref=f1e202]:
+      - generic [ref=f1e203]:
+        - button "Agenda" [ref=f1e304] [cursor=pointer]
+        - button "Clients" [ref=f1e309] [cursor=pointer]
+        - button "Activité" [ref=f1e314] [cursor=pointer]
+        - button "Réglages" [ref=f1e319] [cursor=pointer]
+      - generic [ref=f1e218]:
+        - generic [ref=f1e219]: ÉCHANGES
+        - generic [ref=f1e220]:
+          - button "Messages" [ref=f1e221] [cursor=pointer]
+          - button "Notifications, 2 non lus" [ref=f1e225] [cursor=pointer]:
+            - generic [ref=f1e228]: Notifications
+            - generic [ref=f1e229]: "2"
+    - generic [ref=f1e231]:
+      - generic [ref=f1e232]: Démonstration · données fictives
+      - generic [ref=f1e233]: Le sport, à portée de séance.
+  - generic [ref=f1e234]:
+    - generic [ref=f1e235]:
+      - heading "Réglages coach" [level=1] [ref=f1e506]
+      - generic [ref=f1e238]:
+        - button "Aide" [ref=f1e239] [cursor=pointer]
+        - button "Thomas Martin" [ref=f1e326] [cursor=pointer]:
+          - generic [ref=f1e245]: TM
+    - main "Réglages coach" [ref=f1e507]:
+      - generic [ref=f1e250]:
+        - generic [ref=f1e508]:
+          - button "Retour" [ref=f1e509] [cursor=pointer]
+          - generic [ref=f1e512]: Documents & vérification
+          - button "Revenir à mon agenda" [ref=f1e514] [cursor=pointer]
+        - generic [ref=f1e517]:
+          - navigation "Rubriques des réglages" [ref=f1e518]:
+            - generic [ref=f1e519]:
+              - generic [ref=f1e520]: VOTRE OFFRE
+              - button "Profil & présentation" [ref=f1e521] [cursor=pointer]
+              - button "Séances & tarifs" [ref=f1e524] [cursor=pointer]
+              - button "Lieux & déplacements" [ref=f1e527] [cursor=pointer]
+            - generic [ref=f1e530]:
+              - generic [ref=f1e531]: VOTRE ORGANISATION
+              - button "Disponibilités" [ref=f1e532] [cursor=pointer]
+              - button "Réservations & annulations" [ref=f1e535] [cursor=pointer]
+              - button "Agendas connectés" [ref=f1e538] [cursor=pointer]
+              - button "Préparer vos clients" [ref=f1e541] [cursor=pointer]
+            - generic [ref=f1e544]:
+              - generic [ref=f1e545]: VOTRE COMPTE PROFESSIONNEL
+              - button "Documents & vérifications" [active] [ref=f1e546] [cursor=pointer]
+              - button "Paiements & versements" [ref=f1e549] [cursor=pointer]
+              - button "Préférences de notification" [ref=f1e552] [cursor=pointer]
+          - generic [ref=f1e556]:
+            - generic [ref=f1e695]: DOCUMENTS & VÉRIFICATIONS
+            - heading "Votre dossier coach." [level=1] [ref=f1e696]
+            - generic [ref=f1e697]: Ajoutez vos pièces, puis envoyez vos pratiques à l’équipe pour vérification.
+            - generic [ref=f1e698]: "Simulation : utilisez uniquement des références fictives."
+            - generic [ref=f1e699]:
+              - generic [ref=f1e700]: Vos pratiques sont validées
+              - generic [ref=f1e701]: Vous pouvez retrouver vos justificatifs et leur validité ci-dessous.
+              - generic [ref=f1e702]: 1 validée · 0 en vérification · 0 à préparer
+            - button "Vos pratiques et votre statut" [ref=f1e703] [cursor=pointer]:
+              - generic [ref=f1e705]:
+                - generic [ref=f1e706]: Vos pratiques et votre statut
+                - generic [ref=f1e707]: Préparation physique
+            - heading "1. Vos pièces communes" [level=1] [ref=f1e711]
+            - generic [ref=f1e712]: Identité et assurance · 2 sur 2 ajoutées. Un seul dépôt pour toutes vos pratiques.
+            - button "Identité" [ref=f1e713] [cursor=pointer]:
+              - generic [ref=f1e715]:
+                - generic [ref=f1e716]: Identité
+                - generic [ref=f1e717]: Document ajouté · privé
+            - button "Assurance professionnelle" [ref=f1e720] [cursor=pointer]:
+              - generic [ref=f1e722]:
+                - generic [ref=f1e723]: Assurance professionnelle
+                - generic [ref=f1e724]: Document ajouté · privé
+            - heading "2. Vos qualifications par pratique" [level=1] [ref=f1e728]
+            - generic [ref=f1e729]: Un document peut couvrir plusieurs pratiques. Ouvrez une pratique pour compléter ou consulter ses pièces.
+            - generic [ref=f1e730]:
+              - button "Préparation physique" [ref=f1e731] [cursor=pointer]:
+                - generic [ref=f1e733]:
+                  - generic [ref=f1e734]: Préparation physique
+                  - generic [ref=f1e735]: Validée
+              - generic [ref=f1e738]:
+                - generic [ref=f1e739]: L’équipe vérifiera que vos qualifications couvrent cette pratique et les publics accompagnés.
+                - generic [ref=f1e740]: Profil de démonstration initial.
+                - button "Diplôme ou certification" [ref=f1e743] [cursor=pointer]:
+                  - generic [ref=f1e745]:
+                    - generic [ref=f1e746]: Diplôme ou certification
+                    - generic [ref=f1e747]: Diplôme ou certification · Pièce ajoutée
+                - button "Carte professionnelle" [ref=f1e751] [cursor=pointer]:
+                  - generic [ref=f1e753]:
+                    - generic [ref=f1e754]: Carte professionnelle
+                    - generic [ref=f1e755]: Carte professionnelle · Pièce ajoutée
+                - generic [ref=f1e758]: Cette pratique peut être proposée une fois votre profil publié et vos créneaux ouverts.
+            - button "Tous mes documents" [ref=f1e760] [cursor=pointer]:
+              - generic [ref=f1e762]:
+                - generic [ref=f1e763]: Tous mes documents
+                - generic [ref=f1e764]: 4 documents · consulter, réutiliser ou remplacer
+            - generic [ref=f1e768]: Vos justificatifs restent privés. Seuls vous et l’équipe habilitée pouvez les consulter.
+            - button "Confidentialité de mes documents" [ref=f1e769] [cursor=pointer]
+            - button "Besoin d’aide pour mon dossier" [ref=f1e771] [cursor=pointer]

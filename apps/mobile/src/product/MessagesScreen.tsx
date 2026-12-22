@@ -1,3 +1,4 @@
+import { PagingControls } from "./PagingControls";
 import React, { useEffect, useRef, useState } from "react";
 import { View, Pressable, TextInput } from "react-native";
 import { H2, P, Row, Photo, Field, Button, TextButton } from "./ui";
@@ -76,14 +77,20 @@ export function MessagesScreen({
   store,
   drafts,
   onOpen,
+  listState,
+  onListChange,
 }: {
   store: Store;
   drafts: Record<string, MessageDraft>;
   onOpen: (c: Conversation) => void;
+  listState: { query: string; page: number };
+  onListChange: (value: { query: string; page: number }) => void;
 }) {
-  const [query, setQuery] = useState("");
+  const { query, page } = listState;
   const all = conversations(store),
     shown = all.filter((c) => fold(c.name).includes(fold(query.trim())));
+  const pages = Math.max(1, Math.ceil(shown.length / 20));
+  const currentPage = Math.min(page, pages - 1);
   return (
     <>
       <H2>
@@ -96,7 +103,7 @@ export function MessagesScreen({
         <Field
           label="Rechercher une conversation"
           value={query}
-          onChange={setQuery}
+          onChange={(value) => onListChange({ query: value, page: 0 })}
           placeholder="Un prénom, un nom"
         />
       )}
@@ -106,7 +113,7 @@ export function MessagesScreen({
       {!!all.length && !shown.length && (
         <P muted>Aucune conversation ne correspond à ce nom.</P>
       )}
-      {shown.map((c) => {
+      {shown.slice(currentPage * 20, (currentPage + 1) * 20).map((c) => {
         const draft = drafts[c.id],
           latest = c.latest,
           stamp = latest?.createdAt;
@@ -169,6 +176,7 @@ export function MessagesScreen({
           </Pressable>
         );
       })}
+      <PagingControls label="Conversations" page={currentPage} pages={pages} onChange={(page) => onListChange({ query, page })} />
     </>
   );
 }
@@ -202,29 +210,27 @@ export function ConversationScreen({
   const reading = useRef(false);
   const [showSessions, setShowSessions] = useState(false);
   const booking = thread.bookings.find((b) => b.id === draft.booking) ?? entry;
-  const readKey =
-    thread.messages
-      .filter(
-        (m) =>
-          m.who !== store.account?.id && !m.readBy?.includes(store.account!.id),
-      )
-      .map((m) => m.key)
-      .join("|") +
-    store.notices
-      .filter(
-        (n) =>
-          n.recipient === store.account?.id &&
-          !n.read &&
-          n.event === "message" &&
-          thread.bookings.some((b) => b.id === n.booking),
-      )
-      .map((n) => n.id)
-      .join("|");
+  // Keep the historical page anchored when a new message arrives. Only the current
+  // window is rendered and acknowledged; hidden messages must remain unread.
+  const [historyEnd, setHistoryEnd] = useState<string | null>(null);
+  useEffect(() => setHistoryEnd(null), [thread.id, store.account?.id]);
+  const anchor = historyEnd ? thread.messages.findIndex((m) => m.key === historyEnd) : -1;
+  const end = anchor >= 0 ? anchor + 1 : thread.messages.length;
+  const start = Math.max(0, end - 40);
+  const visibleMessages = thread.messages.slice(start, end);
+  const visibleKeys = new Set(visibleMessages.map((m) => m.id ?? m.key));
+  const readKey = visibleMessages
+    .filter((m) => m.who !== store.account?.id && !m.readBy?.includes(store.account!.id))
+    .map((m) => m.key).join("|") + store.notices.filter((n) =>
+      n.recipient === store.account?.id && !n.read && n.event === "message" &&
+      thread.bookings.some((b) => b.id === n.booking) &&
+      (n.messageId ? visibleKeys.has(n.messageId) : start === 0 && end === thread.messages.length)
+    ).map((n) => n.id).join("|");
   async function markRead() {
     if (reading.current) return;
     reading.current = true;
     try {
-      await onRead(entry.id, receipts(thread));
+      await onRead(entry.id, receipts({ ...thread, messages: visibleMessages }).filter((r) => r.keys.length));
       setReadError(false);
       setReadRevision((n) => n + 1);
     } catch {
@@ -289,7 +295,12 @@ export function ConversationScreen({
           Un objectif à préciser ou une question pratique ? Échangez ici.
         </P>
       )}
-      {thread.messages.map((m) => {
+      {start > 0 && <TextButton onPress={() => setHistoryEnd(thread.messages[start - 1].key)}>Voir les messages précédents</TextButton>}
+      {end < thread.messages.length && <TextButton onPress={() => { setHistoryEnd(null); onScrollEnd(); }}>Revenir aux derniers messages</TextButton>}
+      {thread.messages.slice(0, start).some((m) => m.who !== store.account?.id && !m.readBy?.includes(store.account!.id)) && (
+        <P small muted>Des messages non lus se trouvent plus haut dans l’historique.</P>
+      )}
+      {visibleMessages.map((m) => {
         const group = dateLabel(m.createdAt),
           heading = group !== previous;
         previous = group;
@@ -339,6 +350,7 @@ export function ConversationScreen({
           </React.Fragment>
         );
       })}
+      {end < thread.messages.length && <TextButton onPress={() => setHistoryEnd(thread.messages[Math.min(thread.messages.length, end + 40) - 1].key)}>Voir les messages suivants</TextButton>}
       {visiblePending && (
         <View
           accessibilityLiveRegion="polite"
@@ -399,7 +411,7 @@ export function ConversationScreen({
       />
       <Button
         disabled={!ready || !draft.text.trim() || !!outgoing}
-        onPress={() => void onSend(booking.id).then(onScrollEnd)}
+        onPress={() => { setHistoryEnd(null); void onSend(booking.id).then(onScrollEnd); }}
       >
         Envoyer
       </Button>

@@ -2,6 +2,8 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import fs from "node:fs";
+import { createRequire } from "node:module";
+const { webSecurityHeaders } = createRequire(import.meta.url)("./web-security-headers.cjs");
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const mobile = path.join(root, "apps/mobile");
 const cli = path.join(mobile, "node_modules/expo/bin/cli");
@@ -32,6 +34,6 @@ if (production) {
   for (const name of fs.readdirSync(destination)) {
     if (/^(simulation|recette|coach-volume|web)\.(html|js|json)$/.test(name)) fs.unlinkSync(path.join(destination, name));
   }
-  fs.copyFileSync(path.join(root, "apps/web/production-headers.txt"), path.join(destination, "_headers"));
+  fs.writeFileSync(path.join(destination, "_headers"), webSecurityHeaders(destination));
 }
 console.log(production ? "Production export: connected mode only; provider must apply _headers." : "Development export: simulations retained.");

@@ -1,3 +1,4 @@
+import { offerReadiness } from "./offerReadiness";
 import { offerErrors } from "./experience";
 import { useLocalBack } from "./BackNavigation";
 import { AvailabilityWeekEditor } from "./AvailabilityWeekEditor";
@@ -548,19 +549,27 @@ function ConfigurationEditor({
         </TextButton>
         {store.offers
           .filter((o) => o.coach === actual)
-          .map((o) => (
+          .map((o) => {
+            const readiness = offerReadiness(store, c, o);
+            return (
             <View key={o.id}>
               <Setting
                 title={o.name}
-                description={`${o.duration} min · ${o.kind} · ${euro(o.price)}${o.kind === "Groupe" ? "/personne · " + o.capacity + " places" : ""} · ${o.active ? "Active" : "En pause"}`}
+                description={`${o.duration} min · ${o.kind} · ${euro(o.price)}${o.kind === "Groupe" ? "/personne · " + o.capacity + " places" : ""} · ${readiness.label}`}
                 onPress={() => {
                   setEdit({ ...o });
                   setOfferAttempts(0);
                   setOfferEditing(true);
                 }}
               />
+              {o.active && readiness.label !== "Réservable" && (
+                <TextButton onPress={() => readiness.section === "publish"
+                  ? go("coach") : go("config-native", readiness.section)}>
+                  {readiness.action}
+                </TextButton>
+              )}
             </View>
-          ))}
+          ); })}
         <Button
           style={{ marginTop: 20 }}
           onPress={() => {

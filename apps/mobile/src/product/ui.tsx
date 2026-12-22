@@ -1,7 +1,9 @@
 import { useLocalBack } from "./BackNavigation";
-import React, { useState, useContext, useEffect, useRef } from "react";
+import React, { useState, useContext, useEffect, useRef, useId } from "react";
 import {
   Image,
+  AccessibilityInfo,
+  type TextInputProps,
   ActivityIndicator,
   Modal,
   Platform,
@@ -83,7 +85,7 @@ export function H1({
   style?: TextStyle;
 }) {
   return (
-    <Text accessibilityRole="header" style={[s.h1, style]}>
+    <Text accessibilityRole="header" aria-level={1} style={[s.h1, style]}>
       {children}
     </Text>
   );
@@ -91,16 +93,35 @@ export function H1({
 export function H2({
   children,
   style,
+  heading = true,
 }: {
+  heading?: boolean;
   children: React.ReactNode;
   style?: TextStyle;
 }) {
   return (
-    <Text accessibilityRole="header" style={[s.h2, style]}>
+    <Text accessibilityRole={heading ? "header" : undefined} aria-level={heading ? 2 : undefined} style={[s.h2, style]}>
       {children}
     </Text>
   );
 }
+/** Android/web use a stable live region; iOS needs an explicit announcement. */
+export function LiveMessage({ message, style }: { message: string; style?: TextStyle }) {
+  useEffect(() => {
+    if (message && Platform.OS === "ios") AccessibilityInfo.announceForAccessibility(message);
+  }, [message]);
+  return <P accessibilityLiveRegion="polite" style={style}>{message}</P>;
+}
+
+/** Wrap desktop choices; keep the familiar horizontal rail on small screens. */
+export function OptionsRail({ children, wrap = false, style }: {
+  children: React.ReactNode; wrap?: boolean; style?: ViewStyle;
+}) {
+  return wrap
+    ? <View style={[{ flexDirection: "row", flexWrap: "wrap", gap: 8 }, style]}>{children}</View>
+    : <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[{ gap: 8 }, style]}>{children}</ScrollView>;
+}
+
 export function Wordmark({
   coach = false,
   light = false,
@@ -325,6 +346,7 @@ export function IconButton({
   white = false,
   color = t.ink,
   filled = false,
+  disabled = false,
 }: {
   name: string;
   onPress: () => void;
@@ -333,17 +355,21 @@ export function IconButton({
   white?: boolean;
   color?: string;
   filled?: boolean;
+  disabled?: boolean;
 }) {
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
+      disabled={disabled}
+      accessibilityState={{ disabled }}
       onPress={(e) => {
         e.stopPropagation();
         onPress();
       }}
       style={[
         s.iconButton,
+        disabled && { opacity: 0.4 },
         light && { backgroundColor: t.fog },
         white && { backgroundColor: "#fff" },
       ]}
@@ -374,6 +400,7 @@ export function Chip({
       onPress={onPress}
       style={[
         s.chip,
+        { maxWidth: "100%" },
         {
           backgroundColor: dark
             ? active
@@ -386,7 +413,7 @@ export function Chip({
       ]}
     >
       {icon && <Icon name={icon} size={17} color={color} />}
-      <Text style={{ fontFamily: t.medium, fontSize: 14, color }}>
+      <Text style={{ fontFamily: t.medium, fontSize: 14, color, flexShrink: 1 }}>
         {children}
       </Text>
     </Pressable>
@@ -453,6 +480,8 @@ export function Field({
   secure = false,
   error,
   focusRequest = 0,
+  autoComplete,
+  keyboardType,
 }: {
   label: string;
   value: string;
@@ -463,15 +492,19 @@ export function Field({
   secure?: boolean;
   error?: string;
   focusRequest?: number;
+  autoComplete?: TextInputProps["autoComplete"];
+  keyboardType?: TextInputProps["keyboardType"];
 }) {
   const input = useRef<TextInput>(null);
+  const fieldId = useId();
+  const emailField = label.toLowerCase().includes("mail");
   useEffect(() => {
     if (!focusRequest) return;
     input.current?.focus();
     if (Platform.OS === "web")
       (input.current as unknown as HTMLElement)?.scrollIntoView?.({
         block: "center",
-        behavior: "smooth",
+        behavior: window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
       });
   }, [focusRequest]);
   const [blurred, setBlurred] = React.useState(false);
@@ -487,6 +520,8 @@ export function Field({
       <TextInput
         ref={input}
         aria-invalid={!!error || invalidTime}
+        nativeID={fieldId}
+        aria-describedby={error || invalidTime ? `${fieldId}-error` : undefined}
         accessibilityHint={error}
         accessibilityLabel={label}
         placeholder={placeholder}
@@ -495,13 +530,16 @@ export function Field({
         onBlur={() => setBlurred(true)}
         multiline={multiline}
         secureTextEntry={secure}
-        keyboardType={
+        autoComplete={autoComplete ?? (emailField ? "email" : "off")}
+        autoCorrect={!emailField && !secure}
+        spellCheck={!emailField && !secure}
+        keyboardType={keyboardType ?? (
           numeric
             ? "numeric"
             : label.toLowerCase().includes("mail")
               ? "email-address"
               : "default"
-        }
+        )}
         autoCapitalize={
           label.toLowerCase().includes("mail") ? "none" : "sentences"
         }
@@ -513,6 +551,7 @@ export function Field({
       />
       {!!error && (
         <Text
+          nativeID={`${fieldId}-error`}
           accessibilityRole="alert"
           accessibilityLiveRegion="polite"
           style={s.label}
@@ -521,7 +560,7 @@ export function Field({
         </Text>
       )}
       {!error && invalidTime && (
-        <Text accessibilityLiveRegion="polite" style={s.label}>
+        <Text nativeID={`${fieldId}-error`} accessibilityLiveRegion="polite" style={s.label}>
           Saisissez une heure entre 00:00 et 23:59, au format HH:mm.
         </Text>
       )}
@@ -713,12 +752,14 @@ export function Setting({
   icon,
   onPress,
   right,
+  compact = false,
 }: {
   title: string;
   description?: string;
   icon?: string;
   onPress: () => void;
   right?: React.ReactNode;
+  compact?: boolean;
 }) {
   return (
     <Pressable
@@ -726,12 +767,12 @@ export function Setting({
       accessibilityLabel={title}
       accessibilityHint={description}
       onPress={onPress}
-      style={s.setting}
+      style={[s.setting, compact && { minHeight: t.touch, paddingVertical: 6 }]}
     >
       <Row style={{ flex: 1 }}>
         {icon && <Icon name={icon} />}
         <View style={{ flex: 1 }}>
-          <P bold>{title}</P>
+          <P bold small={compact}>{title}</P>
           {description && (
             <P small muted style={{ marginTop: 4 }}>
               {description}

@@ -1,8 +1,9 @@
+import { tokens as t } from "./tokens";
 import React, { useState } from "react";
 import { Pressable, Switch, View } from "react-native";
 import { Offer, generatedTimes, today, validateIntervals, mins } from "./model";
 import type { CoachSettings, Interval } from "./extendedTypes";
-import { Button, Dialog, Field, P, Row, TextButton, Icon, Setting } from "./ui";
+import { Button, Dialog, Field, P, LiveMessage, Row, TextButton, Icon, Setting } from "./ui";
 
 const price = (o: Offer) =>
   `${o.price.toLocaleString("fr-FR")} €${o.kind === "Groupe" ? "/pers." : ""}`;
@@ -221,6 +222,8 @@ export function AvailabilityIntervals({
                   {stage === "offers" ? "Toutes mes séances" : "Tous mes lieux"}
                 </P>
                 <Switch
+                  trackColor={{ false: t.border, true: t.ink }}
+                  thumbColor={t.white}
                   accessibilityLabel={
                     stage === "offers" ? "Toutes mes séances" : "Tous mes lieux"
                   }
@@ -256,6 +259,8 @@ export function AvailabilityIntervals({
                         </P>
                       </View>
                       <Switch
+                  trackColor={{ false: t.border, true: t.ink }}
+                  thumbColor={t.white}
                         accessibilityLabel={`Proposer ${o.name}`}
                         value={editor.range[2]!.includes(o.id)}
                         onValueChange={(v) =>
@@ -286,6 +291,8 @@ export function AvailabilityIntervals({
                       </P>
                     </View>
                     <Switch
+                  trackColor={{ false: t.border, true: t.ink }}
+                  thumbColor={t.white}
                       accessibilityLabel={`Autoriser ${p.name}`}
                       value={editor.range[3]!.includes(id)}
                       onValueChange={(v) =>
@@ -352,12 +359,9 @@ export function AvailabilityIntervals({
                 error || (editor.range[0] && editor.range[1] ? issue : "")
               ) && (
                 <View
-                  accessibilityLiveRegion="polite"
                   style={{ marginBottom: 12 }}
                 >
-                  <P small style={{ color: "#a32626" }}>
-                    {error || issue}
-                  </P>
+                  <LiveMessage message={error || issue} style={{ color: "#a32626", fontSize: 13 }} />
                 </View>
               )}
               <Setting

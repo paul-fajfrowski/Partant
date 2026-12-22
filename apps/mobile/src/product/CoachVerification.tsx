@@ -201,8 +201,15 @@ export function CoachVerification({ store, setStore, go, message }: FlowProps) {
       <Eyebrow>DOCUMENTS & VÉRIFICATIONS</Eyebrow>
       <H1 style={{ marginTop: 16, marginBottom: 12 }}>Votre dossier coach.</H1>
       <P muted>
-        Ajoutez vos pièces, puis envoyez vos pratiques à l’équipe pour
-        vérification.
+        {v.practices.length > 0 && approved === v.practices.length
+          ? "Votre dossier est validé. Retrouvez vos justificatifs et leurs dates de validité."
+          : v.practices.some((p) => practiceState(v, p, today()) === "expired")
+            ? "Un justificatif est arrivé à échéance. Renouvelez les pièces concernées pour proposer à nouveau ces pratiques."
+            : v.practices.some((p) => ["correction", "rejected"].includes(practiceState(v, p, today())))
+              ? "L’équipe attend des précisions. Consultez son retour pour compléter les pratiques concernées."
+              : pending && pending + approved === v.practices.length
+                ? "Votre dossier est entre les mains de l’équipe. Vous serez informé de sa décision."
+                : "Ajoutez vos pièces, puis envoyez vos pratiques à l’équipe pour vérification."}
       </P>
       {error && !editor ? (
         <Note style={{ marginVertical: 16 }}>{error}</Note>

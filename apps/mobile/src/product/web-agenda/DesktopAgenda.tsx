@@ -290,8 +290,8 @@ function CoachAgenda({
                     );
                   })
                 ) : (
-                  <Text style={s.emptyDay}>
-                    Aucune réservation pour le moment.
+                  <Text style={s.emptyDay} accessibilityLabel="Aucune réservation">
+                    —
                   </Text>
                 )}
               </View>
@@ -316,7 +316,7 @@ function CoachAgenda({
 
       <View style={s.detail}>
         <View style={s.detailCopy}>
-          <Text accessibilityRole="header" style={s.detailTitle}>
+          <Text accessibilityRole="header" aria-level={2} style={s.detailTitle}>
             {dayLabel(activeDay.day)}
           </Text>
           <Text style={s.body}>

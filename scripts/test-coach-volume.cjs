@@ -111,9 +111,18 @@ const report = {
     );
     await H.click("Messages");
     H.ok(
-      H.d.querySelectorAll('[data-testid^="conversation-"]').length === 36,
-      "36 person conversations remain available",
+      H.d.querySelectorAll('[data-testid^="conversation-"]').length === 20,
+      "First page is bounded to 20 conversations",
     );
+    const firstPage = [...H.d.querySelectorAll('[data-testid^="conversation-"]')].map(e => e.dataset.testid);
+    await H.click("Conversations : page suivante");
+    const secondPage = [...H.d.querySelectorAll('[data-testid^="conversation-"]')].map(e => e.dataset.testid);
+    H.ok(secondPage.length === 16 && new Set([...firstPage, ...secondPage]).size === 36, "All 36 conversations accessible across pages");
+    H.d.querySelector(`[data-testid="${secondPage[0]}"]`).click();
+    await H.wait();
+    await H.click("Retour");
+    H.ok(H.d.querySelectorAll('[data-testid^="conversation-"]').length === 16, "Return preserves the second page of conversations");
+    await H.click("Conversations : page précédente");
     await H.click("Camille Martin");
     await H.wait();
     H.ok(
@@ -127,8 +136,8 @@ const report = {
         G.conversations(JSON.parse(H.w.localStorage.getItem(key))).reduce(
           (n, c) => n + c.unread,
           0,
-        ) === 210,
-      "Reading six messages updates only messaging badge",
+        ) === 204,
+      "Reading two six-message conversations updates only messaging badge",
     );
     H.ok(
       nav("Notifications").textContent.includes("20"),

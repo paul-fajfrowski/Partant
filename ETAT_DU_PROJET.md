@@ -1,5 +1,13 @@
 # Partant — réalisé, reste à faire et reprise du projet
 
+## Point de reprise du 22 décembre 2026
+
+Lire d’abord le [contexte partagé](docs/CONTEXTE_PARTAGE_PARTANT.md), le [nouvel audit](docs/audit-complet-partant-2026-12-22.md) et les [corrections de décembre, livraison 39](docs/corrections-audit-39.md). Cette livraison est locale, non poussée au moment de ce compte rendu. Elle améliore les parcours client/coach et l’accessibilité dans la source native/web commune, borne le rendu des listes et prépare la protection de scripts web. Les dépendances compatibles ont été actualisées, mais huit avis racines restent ouverts.
+
+La cible confirmée est une ouverture publique large. Paiement, expéditeur/support, identité juridique, vraie offre publiée, capacité serveur, restauration et recette du binaire signé ne sont pas validés. La pagination du rendu n’est pas une pagination serveur. Aucun achat ni déploiement n’a été effectué pendant ces corrections. Les chiffres ci-dessous décrivent **l’historique d’octobre** ; notamment, l’audit de décembre a trouvé deux membres équipe, ce qui remplace l’ancien constat d’absence d’habilitation sans prouver une permanence opérationnelle.
+
+## Historique du 6 octobre
+
 **Mis à jour le 6 octobre 2026 — point d’entrée pour reprendre le projet.**
 
 **Dernière livraison :** [corrections produit 38](docs/corrections-produit-38.md). Les dix recommandations P38 de l’[audit du 6 octobre](docs/audit-produit-adoption-2026-10-06.md) ont été appliquées ou conservées selon leur décision : découverte sport/prix/date cohérente, checklist alignée, liens de profils et navigation web, onboarding client court, activation coach guidée, sauvegarde clarifiée et actions quotidiennes rapprochées. Les limites commerciales et la recette physique restent ouvertes ; voir les preuves et la [recette terrain](docs/recette-terrain-38.md).

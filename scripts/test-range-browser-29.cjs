@@ -100,9 +100,7 @@ s.settings = {
       });
       await range.waitFor();
       ok(
-        (await p
-          .getByText("Aucune réservation pour le moment.", { exact: true })
-          .count()) > 0,
+        (await (width >= 1080 ? p.getByLabel("Aucune réservation", { exact: true }) : p.getByText("Aucune réservation pour le moment.", { exact: true })).count()) > 0,
         "Empty state refers to reservations",
       );
       ok(

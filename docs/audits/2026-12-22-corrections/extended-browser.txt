@@ -1,0 +1,1 @@
+PASS 19 client/coach UX, bounded history, accessible navigation and applied CSP checks.

@@ -1,0 +1,104 @@
+- generic [ref=e453]:
+  - generic [ref=e819]:
+    - button "Retour" [ref=e820] [cursor=pointer]
+    - generic [ref=e823]: Votre coach
+    - button "Ajouter ou retirer des favoris" [ref=e825] [cursor=pointer]
+  - generic [ref=e454]:
+    - generic [ref=e456]:
+      - img "Portrait de Thomas Martin" [ref=e828]
+      - generic [ref=e831]:
+        - generic [ref=e832]:
+          - generic [ref=e833]: Profil vérifié
+          - button "★ 4,9 · 86 avis" [ref=e838] [cursor=pointer]
+        - heading "Thomas Martin" [level=1] [ref=e840]
+        - generic [ref=e841]:
+          - button "Partager ce profil" [ref=e842] [cursor=pointer]
+          - button "Comparer ce coach" [ref=e844] [cursor=pointer]
+        - generic [ref=e846]: Préparation physique · Paris 11e · Voltaire
+        - button "Votre prochain créneau · mar. 22 déc. à 16:00" [ref=e847] [cursor=pointer]:
+          - generic [ref=e849]:
+            - generic [ref=e850]: Votre prochain créneau · mar. 22 déc. à 16:00
+            - generic [ref=e851]: Coaching individuel · 50 €
+        - heading "« Reprendre, progresser, se surprendre. »" [level=1] [ref=e854]
+        - generic [ref=e855]:
+          - generic [ref=e856]: Renforcement
+          - generic [ref=e858]: Perte de poids
+          - generic [ref=e860]: Remise en forme
+        - generic [ref=e862]:
+          - generic [ref=e863]:
+            - heading "8 ans" [level=1] [ref=e864]
+            - generic [ref=e865]: d’expérience
+          - generic [ref=e866]:
+            - heading "324" [level=1] [ref=e867]
+            - generic [ref=e868]: séances réalisées
+          - generic [ref=e869]:
+            - heading "50 €" [level=1] [ref=e870]
+            - generic [ref=e871]: les 60 minutes
+        - generic [ref=e872]: Votre objectif, votre rythme. Consultez l’approche du coach avant votre séance.
+        - heading "Votre accompagnement" [level=1] [ref=e877]
+        - generic [ref=e879]:
+          - button "Coaching individuel · 50 €" [pressed] [ref=e880] [cursor=pointer]
+          - button "Coaching duo · 70 €" [ref=e882] [cursor=pointer]
+        - heading "Votre prochain moment" [level=1] [ref=e884]
+        - generic [ref=e886]:
+          - generic [ref=e887]:
+            - button "Semaine précédente" [ref=e888] [cursor=pointer]
+            - generic [ref=e891]: décembre 2026
+            - button "Semaine suivante" [ref=e892] [cursor=pointer]
+          - generic [ref=e896]:
+            - button "mardi 22 décembre" [ref=e897] [cursor=pointer]:
+              - generic [ref=e898]: mar
+              - generic [ref=e899]: "22"
+            - button "mercredi 23 décembre" [ref=e900] [cursor=pointer]:
+              - generic [ref=e901]: mer
+              - generic [ref=e902]: "23"
+            - button "jeudi 24 décembre" [ref=e903] [cursor=pointer]:
+              - generic [ref=e904]: jeu
+              - generic [ref=e905]: "24"
+            - button "vendredi 25 décembre" [ref=e906] [cursor=pointer]:
+              - generic [ref=e907]: ven
+              - generic [ref=e908]: "25"
+            - button "samedi 26 décembre" [ref=e909] [cursor=pointer]:
+              - generic [ref=e910]: sam
+              - generic [ref=e911]: "26"
+            - button "dimanche 27 décembre" [ref=e912] [cursor=pointer]:
+              - generic [ref=e913]: dim
+              - generic [ref=e914]: "27"
+            - button "lundi 28 décembre" [ref=e915] [cursor=pointer]:
+              - generic [ref=e916]: lun
+              - generic [ref=e917]: "28"
+        - generic [ref=e918]: mardi 22 décembre · 60 min · Heure de Paris
+        - generic [ref=e919]:
+          - button "16:00" [ref=e920] [cursor=pointer]
+          - button "18:30" [ref=e922] [cursor=pointer]
+        - heading "Faire connaissance" [level=1] [ref=e925]
+        - generic [ref=e926]: On part de là où vous en êtes. Je construis des séances variées pour retrouver de la force et de l’énergie, sans pression de performance. Du premier footing à votre prochain défi, on avance ensemble.
+        - heading "Une séance avec Thomas" [level=1] [ref=e927]
+        - generic [ref=e928]: Un point sur votre objectif, un échauffement progressif, puis du renforcement adapté. Vous repartez avec des repères simples pour progresser entre les séances.
+        - heading "Où on se retrouve" [level=1] [ref=e930]
+        - generic [ref=e931]:
+          - generic [ref=e932]: Square Maurice-Gardette
+          - generic [ref=e933]: Parc · 2 rue du Général-Blaise, 75011 Paris
+        - generic [ref=e934]:
+          - generic [ref=e935]: Square Maurice-Gardette
+          - generic [ref=e936]: Studio · 2 rue du Général-Blaise, 75011 Paris
+        - generic [ref=e937]:
+          - generic [ref=e938]: Chez le client
+          - generic [ref=e939]: Domicile · Paris 11e · Voltaire · rayon 3 km · déplacement inclus
+        - heading "Entre de bonnes mains" [level=1] [ref=e941]
+        - generic [ref=e946]:
+          - generic [ref=e947]: Identité et justificatifs vérifiés
+          - generic [ref=e948]: BPJEPS Activités de la forme
+        - generic [ref=e949]: "Langues : Français, anglais"
+        - generic [ref=e950]: Les vérifications et avis de ce prototype sont fictifs.
+        - heading "Réserver l’esprit libre" [level=1] [ref=e952]
+        - generic [ref=e953]: Annulation gratuite jusqu’à 24 h avant la séance.
+      - generic [ref=e796]:
+        - button "Suivre ses disponibilités" [ref=e954] [cursor=pointer]
+        - button "Voir les avis et réponses" [ref=e956] [cursor=pointer]
+        - button "Signaler ce profil" [ref=e958] [cursor=pointer]
+    - generic [ref=e960]:
+      - generic [ref=e961]:
+        - generic [ref=e962]: 50 €
+        - generic [ref=e963]: la séance
+      - button "Choisir mon créneau" [ref=e964] [cursor=pointer]

@@ -56,7 +56,7 @@ base.coachOverrides = {
           "/?data=preview",
       );
       await p
-        .getByRole(width >= 1080 ? "button" : "tab", {
+        .getByRole(width >= 1080 ? "link" : "tab", {
           name: "Réglages",
           exact: true,
         })

@@ -1,0 +1,349 @@
+[
+  {
+    "cwd": "apps/mobile",
+    "exit": 1,
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 8,
+        "high": 15,
+        "critical": 1,
+        "total": 24
+      },
+      "dependencies": {
+        "prod": 533,
+        "dev": 0,
+        "optional": 11,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 543
+      }
+    },
+    "advisories": [
+      {
+        "name": "cross-spawn",
+        "severity": "critical",
+        "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+        "title": "cross-spawn: Command injection on Windows when spawning batch files"
+      },
+      {
+        "name": "cross-spawn",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+        "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote"
+      },
+      {
+        "name": "cross-spawn",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+        "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path"
+      },
+      {
+        "name": "css-what",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+        "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)"
+      },
+      {
+        "name": "css-what",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+        "title": "css-what: Deeply nested selectors overflow the parser call stack"
+      },
+      {
+        "name": "css-what",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+        "title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack"
+      },
+      {
+        "name": "glob",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+        "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal"
+      },
+      {
+        "name": "glob",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+        "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
+      },
+      {
+        "name": "minimatch",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+        "title": "minimatch has potential denial of service via globparts amplification"
+      },
+      {
+        "name": "minimatch",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+        "title": "minimatch: minimatch.escape() output matches more or less than the literal input"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-4642-5mcj-2rqw",
+        "title": "Forge: ASN.1 OID first arc truncation in asn1.oidToDer"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-6wvx-3r32-xmcg",
+        "title": "Forge: Prototype Pollution in forge.http cookie handling via a malicious Set-Cookie"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-525v-9gp9-w22h",
+        "title": "Forge: TLS client crash when the server sends no certificate"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-7wch-p9px-956x",
+        "title": "Forge: Regular expression denial of service in PEM decoding (pem.decode)"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-h6cr-wjv9-3cpp",
+        "title": "Forge: Denial of Service via infinite loop in BigInteger.modInverse() with negative input (incomplete fix of CVE-2026-33891)"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-4487-j8r4-4g2f",
+        "title": "Forge: verifyCertificateChain() removes trusted CA certificates with the same subject from the CA store"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-5cwg-6vw7-rj6p",
+        "title": "Forge: AES-GCM authentication bypass via unvalidated tagLength option"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-jc66-7q78-782g",
+        "title": "Forge: PKCS#12 MAC forgery and constant-key PBE via zero iteration count"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-8hrf-8g6f-7xwp",
+        "title": "Forge: Denial of service in TLS record processing via a record interleaved with a fragmented handshake message"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-hqq3-7jhf-c5jx",
+        "title": "Forge: Denial of service in TLS record processing via call stack exhaustion"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-5x38-2vff-x55p",
+        "title": "Forge: X.509 basicConstraints bypass in verifyCertificateChain() via deprecated extension OIDs 2.5.29.10 and 2.5.29.13"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-9wg5-mj3p-v49q",
+        "title": "Forge: Certificate signature verified with the issuer's RSA signature scheme"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-2vgq-wchc-25w7",
+        "title": "Forge: Incomplete PKCS#7 padding validation in AES/DES CBC and ECB decryption"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-h46v-rmh6-fq4f",
+        "title": "Forge: X.509 pathLenConstraint not enforced by verifyCertificateChain() for CA certificates without keyUsage"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-6qrw-m8cv-hcxf",
+        "title": "Forge: RSA PKCS#1 v1.5 signature forgery via non-canonical DigestInfo encoding"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-6889-vf6x-f3g5",
+        "title": "Forge: Ed25519 signature verification accepts small-order public keys"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-w4xr-hqv8-ch44",
+        "title": "Forge: TLS client crash on an unsupported ServerHello compression method"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-j8rw-jp99-435v",
+        "title": "Forge: TLS client crash on a handshake record received without a session"
+      },
+      {
+        "name": "node-forge",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-6cv4-p8m7-4r25",
+        "title": "Forge: ReDoS in forge.http response header and cookie trimming"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp",
+        "title": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm"
+      },
+      {
+        "name": "node-forge",
+        "severity": "low",
+        "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
+        "title": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus"
+      },
+      {
+        "name": "node-forge",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-rhr8-3pm8-cq29",
+        "title": "Forge: ASN.1 resource exhaustion via BIT STRING decoding in asn1.fromDer"
+      },
+      {
+        "name": "plist",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-rwwr-mcmf-whxp",
+        "title": "plist has uncontrolled recursion in its binary property-list parser"
+      },
+      {
+        "name": "semver",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+      },
+      {
+        "name": "terser",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
+        "title": "Terser: Input sourcemap sourcesContent leaks, revealing input source code"
+      },
+      {
+        "name": "ws",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+        "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+      },
+      {
+        "name": "zod",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+        "title": "Zod can exhaust memory while validating oversized constrained collections"
+      }
+    ]
+  },
+  {
+    "cwd": "tools/qa",
+    "exit": 1,
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 2,
+        "critical": 0,
+        "total": 2
+      },
+      "dependencies": {
+        "prod": 42,
+        "dev": 0,
+        "optional": 1,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 42
+      }
+    },
+    "advisories": [
+      {
+        "name": "parse5",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-wp8c-jm64-5g84",
+        "title": "parse5: denial of service through incorrect low-surrogate pairing"
+      },
+      {
+        "name": "undici",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+        "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser"
+      },
+      {
+        "name": "undici",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+        "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens"
+      },
+      {
+        "name": "undici",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+        "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings"
+      },
+      {
+        "name": "undici",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+        "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects"
+      },
+      {
+        "name": "undici",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-2m5v-pch6-74hx",
+        "title": "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent"
+      },
+      {
+        "name": "undici",
+        "severity": "high",
+        "url": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm",
+        "title": "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation"
+      },
+      {
+        "name": "undici",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-9fm3-97px-rjf6",
+        "title": "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering"
+      },
+      {
+        "name": "undici",
+        "severity": "moderate",
+        "url": "https://github.com/advisories/GHSA-55wc-3pg8-jfw6",
+        "title": "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor"
+      }
+    ]
+  },
+  {
+    "cwd": "services/calendar",
+    "exit": 0,
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 3,
+        "dev": 0,
+        "optional": 0,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 2
+      }
+    },
+    "advisories": []
+  }
+]

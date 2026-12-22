@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '../node_modules');
-for (const [name, version] of [['react-native-web','0.21.2'],['braces','3.0.3'],['node-forge','1.4.0']]) {
+for (const [name, version] of [['react-native-web','0.21.2'],['braces','3.0.3'],['node-forge','1.4.5']]) {
   if (require(path.join(root,name,'package.json')).version !== version)
     throw Error(`Review mitigation after dependency update: ${name}`);
 }
@@ -38,7 +38,6 @@ for (const name of ['compile', 'expand', 'stringify']) {
   const before = name === 'stringify' ? 'module.exports = (ast, options = {}) => {' : `const ${name} = (ast, options = {}) => {`;
   replace(`braces/lib/${name}.js`, before, before + "\n  require('./partant-depth')(ast);");
 }
-// GHSA-86w9-cpqp-85rv: ASN.1 validator tolerates extra nested sequence members.
-// DigestAlgorithm permits OID, optionally NULL, and no additional elements.
-replace('node-forge/lib/rsa.js', '            obj.value.length !== 2) {',
-  '            obj.value.length !== 2 ||\n            obj.value[0].value.length < 1 ||\n            obj.value[0].value.length > 2 ||\n            (obj.value[0].value.length === 2 && (!Object.prototype.hasOwnProperty.call(capture, \'parameters\') || capture.parameters !== \'\'))) {');
+// node-forge 1.4.5 includes the upstream correction; the old 1.4.0 source
+// replacement is intentionally no longer applied. Functional regression checks
+// remain in the QA suite; npm advisories are still reported independently.

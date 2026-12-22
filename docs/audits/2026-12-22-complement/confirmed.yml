@@ -1,0 +1,23 @@
+- generic [ref=e453]:
+  - generic [ref=e819]:
+    - button "Retour" [ref=e820] [cursor=pointer]
+    - generic [ref=e823]: Séance confirmée
+  - generic [ref=e969]:
+    - generic [ref=e1129]:
+      - generic [ref=e1133]: C’EST DANS L’AGENDA.
+      - heading "Vous êtes partant." [level=1] [ref=e1134]
+      - generic [ref=e1135]: Thomas vous attend. Votre séance est confirmée.
+    - generic [ref=e1136]:
+      - generic [ref=e1137]: VOTRE SÉANCE
+      - generic [ref=e1138]: mar. 22 déc. · 16:00
+      - generic [ref=e1139]:
+        - img "Portrait de coach" [ref=e1140]
+        - generic [ref=e1143]:
+          - generic [ref=e1144]: Thomas Martin
+          - generic [ref=e1145]: Coaching individuel · 60 min
+      - generic [ref=e1147]: 2 rue du Général-Blaise, 75011 Paris
+    - button "Voir ma séance" [ref=e1148] [cursor=pointer]
+    - button "Ajouter au calendrier" [ref=e1150] [cursor=pointer]
+    - button "Garder Thomas dans mes favoris" [ref=e1152] [cursor=pointer]
+    - button "Retrouver mes séances" [ref=e1154] [cursor=pointer]
+    - generic [ref=e1156]: Confirmation de démonstration · aucun débit réel

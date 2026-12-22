@@ -1,0 +1,102 @@
+- generic [ref=f1e196]:
+  - navigation "Navigation principale" [ref=f1e197]:
+    - generic [ref=f1e198]:
+      - generic [ref=f1e199]: partant
+      - generic [ref=f1e200]: Espace coach
+    - generic [ref=f1e202]:
+      - generic [ref=f1e203]:
+        - button "Agenda" [ref=f1e304] [cursor=pointer]
+        - button "Clients" [ref=f1e309] [cursor=pointer]
+        - button "Activité" [ref=f1e314] [cursor=pointer]
+        - button "Réglages" [ref=f1e319] [cursor=pointer]
+      - generic [ref=f1e218]:
+        - generic [ref=f1e219]: ÉCHANGES
+        - generic [ref=f1e220]:
+          - button "Messages" [ref=f1e221] [cursor=pointer]
+          - button "Notifications, 2 non lus" [ref=f1e225] [cursor=pointer]:
+            - generic [ref=f1e228]: Notifications
+            - generic [ref=f1e229]: "2"
+    - generic [ref=f1e231]:
+      - generic [ref=f1e232]: Démonstration · données fictives
+      - generic [ref=f1e233]: Le sport, à portée de séance.
+  - generic [ref=f1e234]:
+    - generic [ref=f1e235]:
+      - heading "Réglages coach" [level=1] [ref=f1e506]
+      - generic [ref=f1e238]:
+        - button "Aide" [ref=f1e239] [cursor=pointer]
+        - button "Thomas Martin" [ref=f1e326] [cursor=pointer]:
+          - generic [ref=f1e245]: TM
+    - main "Réglages coach" [ref=f1e507]:
+      - generic [ref=f1e250]:
+        - generic [ref=f1e508]:
+          - button "Retour" [ref=f1e509] [cursor=pointer]
+          - generic [ref=f1e512]: Disponibilités
+          - button "Revenir à mon agenda" [ref=f1e514] [cursor=pointer]
+        - generic [ref=f1e260]:
+          - generic [ref=f1e517]:
+            - navigation "Rubriques des réglages" [ref=f1e518]:
+              - generic [ref=f1e519]:
+                - generic [ref=f1e520]: VOTRE OFFRE
+                - button "Profil & présentation" [ref=f1e521] [cursor=pointer]
+                - button "Séances & tarifs" [ref=f1e524] [cursor=pointer]
+                - button "Lieux & déplacements" [ref=f1e527] [cursor=pointer]
+              - generic [ref=f1e530]:
+                - generic [ref=f1e531]: VOTRE ORGANISATION
+                - button "Disponibilités" [ref=f1e532] [cursor=pointer]
+                - button "Réservations & annulations" [ref=f1e535] [cursor=pointer]
+                - button "Agendas connectés" [ref=f1e538] [cursor=pointer]
+                - button "Préparer vos clients" [ref=f1e541] [cursor=pointer]
+              - generic [ref=f1e544]:
+                - generic [ref=f1e545]: VOTRE COMPTE PROFESSIONNEL
+                - button "Documents & vérifications" [ref=f1e546] [cursor=pointer]
+                - button "Paiements & versements" [ref=f1e549] [cursor=pointer]
+                - button "Préférences de notification" [ref=f1e552] [cursor=pointer]
+            - generic [ref=f1e557]:
+              - heading "Semaine habituelle" [level=1] [ref=f1e558]
+              - generic [ref=f1e559]: Vos horaires se répètent chaque semaine. Choisissez un jour pour les modifier.
+              - generic [ref=f1e560]:
+                - generic [ref=f1e561]:
+                  - button "Configurer lundi" [active] [ref=f1e562] [cursor=pointer]:
+                    - generic [ref=f1e564]:
+                      - generic [ref=f1e565]: Lundi
+                      - generic [ref=f1e566]: 1 plage · de 09:00–21:00
+                  - button "Configurer mardi" [ref=f1e569] [cursor=pointer]:
+                    - generic [ref=f1e571]:
+                      - generic [ref=f1e572]: Mardi
+                      - generic [ref=f1e573]: 1 plage · de 09:00–21:00
+                  - button "Configurer mercredi" [ref=f1e576] [cursor=pointer]:
+                    - generic [ref=f1e578]:
+                      - generic [ref=f1e579]: Mercredi
+                      - generic [ref=f1e580]: 1 plage · de 09:00–21:00
+                  - button "Configurer jeudi" [ref=f1e583] [cursor=pointer]:
+                    - generic [ref=f1e585]:
+                      - generic [ref=f1e586]: Jeudi
+                      - generic [ref=f1e587]: 1 plage · de 09:00–21:00
+                  - button "Configurer vendredi" [ref=f1e590] [cursor=pointer]:
+                    - generic [ref=f1e592]:
+                      - generic [ref=f1e593]: Vendredi
+                      - generic [ref=f1e594]: 1 plage · de 09:00–21:00
+                  - button "Configurer samedi" [ref=f1e597] [cursor=pointer]:
+                    - generic [ref=f1e599]:
+                      - generic [ref=f1e600]: Samedi
+                      - generic [ref=f1e601]: 1 plage · de 09:00–21:00
+                  - button "Configurer dimanche" [ref=f1e604] [cursor=pointer]:
+                    - generic [ref=f1e606]:
+                      - generic [ref=f1e607]: Dimanche
+                      - generic [ref=f1e608]: Aucune disponibilité
+                - generic [ref=f1e611]:
+                  - generic [ref=f1e624]:
+                    - heading "Lundi" [level=1] [ref=f1e625]
+                    - button "Copier ce jour" [ref=f1e626] [cursor=pointer]
+                  - generic [ref=f1e628]: 1 plage · de 09:00–21:00
+                  - generic [ref=f1e629]:
+                    - button "Modifier la plage 09:00–21:00" [ref=f1e630] [cursor=pointer]:
+                      - generic [ref=f1e632]:
+                        - generic [ref=f1e633]: 09:00–21:00
+                        - generic [ref=f1e634]: Toutes mes séances · Tous les lieux compatibles
+                    - button "Ajouter une plage" [ref=f1e637] [cursor=pointer]
+              - button "Modifier une seule date" [ref=f1e614] [cursor=pointer]:
+                - generic [ref=f1e616]:
+                  - generic [ref=f1e617]: Modifier une seule date
+                  - generic [ref=f1e618]: Un changement ponctuel sans modifier votre semaine habituelle.
+          - button "Enregistrer les modifications" [ref=f1e622] [cursor=pointer]

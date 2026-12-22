@@ -32,6 +32,7 @@ export type DesktopShellProps = {
   role: "client" | "coach" | "team";
   activeItem?: DesktopNavItem;
   onNavigate: (item: DesktopNavItem) => void;
+  navigationURL?: (item: DesktopNavItem) => string | undefined;
   children: React.ReactNode;
   title: string;
   subtitle?: string;
@@ -115,6 +116,7 @@ function NavigationButton({
   onPress,
   compact = false,
   avatar,
+  href,
 }: {
   item: NavEntry;
   selected: boolean;
@@ -123,6 +125,7 @@ function NavigationButton({
   onPress: () => void;
   compact?: boolean;
   avatar?: string;
+  href?: string;
 }) {
   const [focused, setFocused] = useState(false);
   const [hovered, setHovered] = useState(false);
@@ -131,7 +134,8 @@ function NavigationButton({
   return (
     <Pressable
       testID={`desktop-nav-${item.id}`}
-      accessibilityRole="button"
+      accessibilityRole={href && !disabled ? "link" : "button"}
+      {...(href && !disabled ? { href } : {})}
       accessibilityLabel={
         unread
           ? `${item.label}, ${unread} non lu${unread > 1 ? "s" : ""}`
@@ -139,7 +143,12 @@ function NavigationButton({
       }
       accessibilityState={{ selected, disabled: !!disabled }}
       disabled={disabled}
-      onPress={onPress}
+      onPress={(event) => {
+        const e = event.nativeEvent as unknown as { metaKey?: boolean; ctrlKey?: boolean; shiftKey?: boolean; altKey?: boolean };
+        if (href && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
+        if (href) event.preventDefault();
+        onPress();
+      }}
       onFocus={() => setFocused(true)}
       onBlur={() => setFocused(false)}
       onHoverIn={() => setHovered(true)}
@@ -186,6 +195,7 @@ export function DesktopShell({
   role,
   activeItem,
   onNavigate,
+  navigationURL,
   children,
   title,
   subtitle,
@@ -199,6 +209,7 @@ export function DesktopShell({
   contentStyle,
   sidebarFooter,
 }: DesktopShellProps) {
+  const [skipFocused, setSkipFocused] = useState(false);
   const teamSpace = role === "team" && staff;
   const items = teamSpace
     ? [{...teamItem,label:teamLabel}]
@@ -221,6 +232,7 @@ export function DesktopShell({
     <NavigationButton
       key={item.id}
       item={item}
+      href={navigationURL?.(item.id)}
       selected={activeItem === item.id}
       count={
         item.id === "messages" || item.id === "notifications"
@@ -233,6 +245,13 @@ export function DesktopShell({
   );
   return (
     <View style={s.shell} testID="desktop-shell">
+      {React.createElement("a", {
+        href: "#partant-main",
+        onFocus: () => setSkipFocused(true), onBlur: () => setSkipFocused(false),
+        onClick: (event: React.MouseEvent) => { event.preventDefault(); document.getElementById("partant-main")?.focus(); },
+        style: { position: "absolute", zIndex: 100, left: 12, top: skipFocused ? 12 : -100, padding: 14, background: t.ink, color: t.white, borderRadius: t.pill, fontFamily: t.font },
+      }, "Aller au contenu principal")}
+
       <View
         style={s.sidebar}
         role="navigation"
@@ -270,7 +289,7 @@ export function DesktopShell({
       <View style={s.workspace}>
         <View style={s.header}>
           <View style={s.heading}>
-            <Text accessibilityRole="header" numberOfLines={1} style={s.title}>
+            <Text numberOfLines={1} style={s.title}>
               {title}
             </Text>
             {!!subtitle && (
@@ -283,6 +302,7 @@ export function DesktopShell({
             <NavigationButton
               compact
               item={{ id: "help", icon: "help", label: "Aide" }}
+              href={navigationURL?.("help")}
               selected={activeItem === "help"}
               disabled={navigationDisabled}
               onPress={() => onNavigate("help")}
@@ -290,6 +310,7 @@ export function DesktopShell({
             <NavigationButton
               compact
               avatar={initials}
+              href={navigationURL?.("account")}
               item={{
                 id: "account",
                 icon: "user",
@@ -301,7 +322,7 @@ export function DesktopShell({
             />
           </View>
         </View>
-        <View style={s.main} role="main" accessibilityLabel={title}>
+        <View nativeID="partant-main" tabIndex={-1} style={s.main} role="main" accessibilityLabel={title}>
           <View
             style={[
               s.content,
@@ -333,7 +354,7 @@ const s = StyleSheet.create({
     borderRightColor: t.border,
     backgroundColor: "#fafafa",
   },
-  brand: { paddingTop: 32, paddingHorizontal: 14, paddingBottom: 40 },
+  brand: { paddingTop: 32, paddingHorizontal: 14, paddingBottom: 24 },
   spaceLabel: {
     fontFamily: t.font,
     fontSize: 13,

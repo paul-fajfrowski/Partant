@@ -1,0 +1,25 @@
+- generic [ref=e453]:
+  - generic [ref=e969]:
+    - generic [ref=e1157]: partant
+    - heading "Vos rendez-vous avec vous-même." [level=1] [ref=e1158]
+    - generic [ref=e1159]: On garde le rythme.
+    - generic [ref=e1160]:
+      - button "À venir" [pressed] [ref=e1161] [cursor=pointer]
+      - button "Passées" [ref=e1163] [cursor=pointer]
+    - button "mar. 22 déc. · 16:00 Confirmée Portrait de coach Thomas Martin Coaching individuel · 60 min Square Maurice-Gardette · 60 min 50 €" [ref=e1165] [cursor=pointer]:
+      - generic [ref=e1166]:
+        - generic [ref=e1167]: mar. 22 déc. · 16:00
+        - generic [ref=e1168]: Confirmée
+      - generic [ref=e1170]:
+        - img "Portrait de coach" [ref=e1171]
+        - generic [ref=e1174]:
+          - generic [ref=e1175]: Thomas Martin
+          - generic [ref=e1176]: Coaching individuel · 60 min
+      - generic [ref=e1177]:
+        - generic [ref=e1178]: Square Maurice-Gardette · 60 min
+        - generic [ref=e1179]: 50 €
+  - tablist "Navigation client" [ref=e1180]:
+    - tab "Explorer" [ref=e1181] [cursor=pointer]
+    - tab "Favoris" [ref=e1186] [cursor=pointer]
+    - tab "Séances" [ref=e1190] [cursor=pointer]
+    - tab "Mon espace" [ref=e1195] [cursor=pointer]

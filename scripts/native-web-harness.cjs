@@ -110,7 +110,8 @@ function findButton(text) {
     ...d.querySelectorAll('[role="button"],button,[role="tab"],[role="radio"]'),
   ].find(
     (el) =>
-      el.textContent.trim() === text || el.getAttribute("aria-label") === text,
+      el.textContent.trim() === text || el.getAttribute("aria-label") === text ||
+      (el.getAttribute("role") === "tab" && el.getAttribute("aria-label")?.startsWith(text + ", ")),
   );
   return el;
 }

@@ -1,3 +1,5 @@
+import { PagingControls } from "./PagingControls";
+import { LiveMessage, OptionsRail } from "./ui";
 import { useProductRoutes } from "./useProductRoutes";
 import {
   productRouteURL,
@@ -435,6 +437,8 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
   const [notificationActionsOnly, setNotificationActionsOnly] = useState(false);
   const notificationOffset = useRef(0);
   const notificationRestore = useRef<number | null>(null);
+  const [messageList, setMessageList] = useState({ query: "", page: 0 });
+  useEffect(() => setMessageList({ query: "", page: 0 }), [store.account?.id, live]);
   const lastIdentity = useRef(store.account?.id);
   useEffect(() => {
     if (lastIdentity.current !== store.account?.id) {
@@ -943,6 +947,11 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               parseFloat((a.rating ?? "0").replace(",", "."))
             : (a.dist ?? 999) - (b.dist ?? 999),
     );
+  const [resultsPage, setResultsPage] = useState(0);
+  const resultsPages = Math.max(1, Math.ceil(results.length / 12));
+  const visibleResultsPage = Math.min(resultsPage, resultsPages - 1);
+  const resultsKey = JSON.stringify([store.account?.id, live, store.preferences.city, sport, query, format, sessionKind, budget, distance, day, dateExplicit, hour, period, sort]);
+  useEffect(() => setResultsPage(0), [resultsKey]);
   const route: ProductRoute | null = routeViews.includes(screen)
     ? {
         view: screen,
@@ -1351,11 +1360,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             onPress={() => setWeek(Math.min(12, week + 1))}
           />
         </Row>
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={{ gap: 8 }}
-        >
+        <OptionsRail wrap={webWide}>
           {Array.from({ length: 7 }, (_, i) => {
             const d = addDays(start, i),
               selected = d === day;
@@ -1385,7 +1390,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               </Pressable>
             );
           })}
-        </ScrollView>
+        </OptionsRail>
       </View>
     );
   }
@@ -1981,6 +1986,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             )}
             <Field
               label={live ? "Code reçu par e-mail" : "Code de démonstration"}
+              autoComplete={live ? "one-time-code" : "off"}
               value={code}
               onChange={setCode}
               numeric
@@ -2037,7 +2043,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
   if (screen === "explore")
     content = (
       <>
-        <View style={[styles.top, { paddingTop: webWide ? 16 : 20 }]}>
+        <View style={[styles.top, { paddingTop: webWide ? 16 : 8, paddingBottom: webWide ? 32 : 28 }]}>
           <Row between>
             <Wordmark light />
             <Pressable
@@ -2067,9 +2073,9 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
           >
             On bouge quand ?
           </H1>
-          <P style={{ color: "#c6c6c6", fontSize: 14 }}>
+          {webWide && <P style={{ color: "#c6c6c6", fontSize: 14 }}>
             Trouvez votre coach. Réservez votre moment.
-          </P>
+          </P>}
           <ScrollView
             horizontal
             showsHorizontalScrollIndicator={false}
@@ -2159,7 +2165,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                 )[0];
               return upcoming ? (
                 <View style={{ paddingHorizontal: 24, paddingTop: 12 }}>
-                  <Setting
+                  <Setting compact={!webWide}
                     title="Votre prochaine séance"
                     description={`${dayLabel(upcoming.day, true)} · ${upcoming.time} · ${upcoming.serviceName}`}
                     onPress={() => {
@@ -2170,7 +2176,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                 </View>
               ) : last && coaches.some((c) => c.id === last.coach) ? (
                 <View style={{ paddingHorizontal: 24, paddingTop: 12 }}>
-                  <Setting
+                  <Setting compact={!webWide}
                     title="Retrouver votre coach"
                     description={coaches.find((c) => c.id === last.coach)!.name}
                     onPress={() =>
@@ -2258,6 +2264,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               onPress={() => setModal("filters")}
             />
           </Row>
+          {webWide ? (
           <ScrollView
             horizontal
             showsHorizontalScrollIndicator={false}
@@ -2277,6 +2284,9 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               </Chip>
             ))}
           </ScrollView>
+          ) : sessionKind !== "Tous" ? (
+            <Row style={{ paddingHorizontal: 24, paddingTop: 8 }}><Chip onPress={() => setSessionKind("Tous")}>{sessionKind} ×</Chip></Row>
+          ) : null}
           {(budget < 300 || distance < 10 || format !== "Tous") && (
             <ScrollView
               horizontal
@@ -2440,7 +2450,8 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                   : undefined
               }
             >
-              {results.map(card)}
+              {results.slice(visibleResultsPage * 12, (visibleResultsPage + 1) * 12).map(card)}
+              <View style={{ width: "100%", paddingHorizontal: webWide ? 0 : 24 }}><PagingControls label="Coachs" page={visibleResultsPage} pages={resultsPages} onChange={(page) => { setResultsPage(page); scroll.current?.scrollTo({ y: 0, animated: false }); }} /></View>
             </View>
           ) : (
             <Section>
@@ -2535,11 +2546,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
     const bookingPanel = (
       <>
         <H2 style={{ marginTop: 24 }}>Votre accompagnement</H2>
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={{ gap: 8, paddingVertical: 24 }}
-        >
+        <OptionsRail wrap={webWide} style={{ paddingVertical: 20 }}>
           {offers.map((o) => (
             <Chip
               key={o.id}
@@ -2553,7 +2560,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               {euro(offerDisplayPrice(store, coach, o, format).price)}
             </Chip>
           ))}
-        </ScrollView>
+        </OptionsRail>
         {(store.groups ?? [])
           .filter(
             (g) =>
@@ -2616,29 +2623,6 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             )}
           </Row>
           <H1 style={{ marginTop: 16, marginBottom: 6 }}>{coach.name}</H1>
-          <Row wrap>
-            <TextButton onPress={() => run(shareCoach)}>
-              Partager ce profil
-            </TextButton>
-            <TextButton
-              onPress={() => {
-                setComparison((xs) =>
-                  xs.includes(coach.id)
-                    ? xs.filter((id) => id !== coach.id)
-                    : [...xs.slice(-1), coach.id],
-                );
-                setNotice(
-                  comparison.includes(coach.id)
-                    ? "Coach retiré de la comparaison."
-                    : "Coach ajouté. Retrouvez la comparaison dans Explorer.",
-                );
-              }}
-            >
-              {comparison.includes(coach.id)
-                ? "Retirer de la comparaison"
-                : "Comparer ce coach"}
-            </TextButton>
-          </Row>
           <P muted>
             {coach.sport} · {coach.area}
           </P>
@@ -2684,6 +2668,29 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                 </>
               );
             })()}
+          <Row wrap>
+            <TextButton onPress={() => run(shareCoach)}>
+              Partager ce profil
+            </TextButton>
+            <TextButton
+              onPress={() => {
+                setComparison((xs) =>
+                  xs.includes(coach.id)
+                    ? xs.filter((id) => id !== coach.id)
+                    : [...xs.slice(-1), coach.id],
+                );
+                setNotice(
+                  comparison.includes(coach.id)
+                    ? "Coach retiré de la comparaison."
+                    : "Coach ajouté. Retrouvez la comparaison dans Explorer.",
+                );
+              }}
+            >
+              {comparison.includes(coach.id)
+                ? "Retirer de la comparaison"
+                : "Comparer ce coach"}
+            </TextButton>
+          </Row>
           {!!coach.quote && (
             <H2 style={{ fontSize: 22, marginTop: 22, marginBottom: 12 }}>
               « {coach.quote} »
@@ -2702,13 +2709,13 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             {
               <>
                 <View>
-                  <H2>{coach.years} ans</H2>
+                  <H2 heading={false}>{coach.years} ans</H2>
                   <P small muted>
                     d’expérience
                   </P>
                 </View>
                 <View>
-                  <H2>{coach.sessions}</H2>
+                  <H2 heading={false}>{coach.sessions}</H2>
                   <P small muted>
                     séances réalisées
                   </P>
@@ -2716,7 +2723,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
               </>
             }
             <View>
-              <H2>{`${offer && offerDisplayPrice(store, coach, offer, format).variablePrice ? "Dès " : ""}${euro(offer ? offerDisplayPrice(store, coach, offer, format).price : coach.price)}`}</H2>
+              <H2 heading={false}>{`${offer && offerDisplayPrice(store, coach, offer, format).variablePrice ? "Dès " : ""}${euro(offer ? offerDisplayPrice(store, coach, offer, format).price : coach.price)}`}</H2>
               <P small muted>
                 les {offer?.duration ?? 60} minutes
               </P>
@@ -3916,6 +3923,11 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
         <MessagesScreen
           store={store}
           drafts={messageDrafts.drafts}
+          listState={messageList}
+          onListChange={(value) => {
+            if (value.page !== messageList.page) scroll.current?.scrollTo({ y: 0, animated: false });
+            setMessageList(value);
+          }}
           onOpen={(c) => {
             const saved = messageDrafts.drafts[c.id]?.booking;
             setSelectedBooking(
@@ -4986,6 +4998,7 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
   if (modal === "filters")
     modalBody = (
       <>
+        <Select label="Type de séance" value={sessionKind} items={["Tous", "Individuel", "Duo", "Groupe"]} onChange={setSessionKind} />
         <View style={{ marginBottom: 18 }}>
           <P bold>Prix maximum par séance · {budget} €</P>
           <BudgetSlider value={budget} onChange={setBudget} />
@@ -6006,6 +6019,11 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             <MessagesScreen
               store={store}
               drafts={messageDrafts.drafts}
+              listState={messageList}
+              onListChange={(value) => {
+                if (value.page !== messageList.page) scroll.current?.scrollTo({ y: 0, animated: false });
+                setMessageList(value);
+              }}
               onOpen={(c) => {
                 const saved = messageDrafts.drafts[c.id]?.booking;
                 setSelectedBooking(
@@ -6294,6 +6312,8 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                     : screen === id,
                 }}
                 key={id}
+                accessibilityLabel={!coachBottom && id === "account" && unreadMessages + unread > 0
+                  ? `${title}, ${unreadMessages} message${unreadMessages > 1 ? "s" : ""} non lu${unreadMessages > 1 ? "s" : ""}, ${unread} notification${unread > 1 ? "s" : ""} non lue${unread > 1 ? "s" : ""}` : title}
                 onPress={() => {
                   if (busy || (live && market.pending > 0)) return;
                   go(coachBottom ? "coach" : id);
@@ -6301,6 +6321,11 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
                 }}
                 style={styles.navItem}
               >
+                {!coachBottom && id === "account" && unreadMessages + unread > 0 && (
+                  <View testID="account-unread-badge" accessible={false} style={{ position: "absolute", right: 8, top: 0, borderRadius: t.pill, backgroundColor: t.ink, minWidth: 18, paddingHorizontal: 4, alignItems: "center" }}>
+                    <P small style={{ color: t.white, fontSize: 10, lineHeight: 16 }}>{unreadMessages + unread > 99 ? "99+" : unreadMessages + unread}</P>
+                  </View>
+                )}
                 <Icon
                   name={icon}
                   color={
@@ -6345,11 +6370,9 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             (screen === "coach" && coachTab === "settings")) && (
             <TextButton onPress={() => go("team")}>Espace équipe</TextButton>
           )}
-        {!!notice && (!live || market.pending === 0) && (
-          <View pointerEvents="none" style={styles.toast}>
-            <P style={{ fontSize: 14, color: "#fff" }}>{notice}</P>
-          </View>
-        )}
+        <View pointerEvents="none" style={notice && (!live || market.pending === 0) ? styles.toast : { position: "absolute", width: 0, height: 0, overflow: "hidden" }}>
+          <LiveMessage message={!live || market.pending === 0 ? notice : ""} style={{ fontSize: 14, color: t.white }} />
+        </View>
         {((busy && !authTransition) || market.leaving) && (
           <View
             style={{
@@ -6435,6 +6458,14 @@ function ProductAppContent({ live = false }: { live?: boolean }) {
             store.teamAccess?.role === "support" ? "Assistance" : undefined
           }
           unreadCounts={{ messages: unreadMessages, notifications: unread }}
+          navigationURL={(item) => {
+            if (item === "team" || Platform.OS !== "web") return undefined;
+            const route: ProductRoute = ["agenda", "clients", "activity", "settings"].includes(item)
+              ? { view: "coach", tab: item }
+              : { view: item === "help" ? "support-native" : item === "account"
+                ? (!store.account ? "welcome" : store.account.role === "coach" ? "account-native" : "account") : item };
+            return productRouteURL(window.location.href, route);
+          }}
           navigationDisabled={
             authTransition || busy || (live && market.pending > 0)
           }

@@ -371,7 +371,7 @@ async function noOverflow(page, label) {
     .getByRole("button", { name: "Valider le paiement simulé", exact: true })
     .click();
   await client
-    .getByRole("heading", { name: "Séance confirmée", exact: true })
+    .getByRole("heading", { name: "Vous êtes partant.", level: 1, exact: true })
     .waitFor();
   ok(true, "Complete booking reaches confirmation");
   const persisted = await client.evaluate(() =>

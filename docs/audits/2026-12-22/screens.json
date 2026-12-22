@@ -1,0 +1,282 @@
+[
+  {
+    "name": "client-390-explore",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=explore",
+    "text": "partant\nParis 11e\nOn bouge quand ?\nTrouvez votre coach. Réservez votre moment.\nProchainement\nAujourd’hui\nCe soir\nDemain\nDate & heure\nRetrouver votre coach\nSarah Dubois\nTout\nRunning\nPilates\nMusculation\nBoxe\nYoga\nAutres\nTous\nIndividuel\nDuo\nGroupe\nDes coachs, tout près.\n6 disponibles · prochains créneaux\nTrier\nProfil vérifié\nThomas Martin\n★ 4,9 (86)\nPréparation physique\n50 € / 60 min\nCoaching individuel · Paris 11e · Voltaire · 0,8 km\nAujourd’hui · Réservation immédiate\n10:00\n16:00\n18:30\nSquare Maurice-Gardette · Chez le client · Prix de la séance\nProfil vérifié\nIdriss Benali\n★ 4,9 (63)\nRunning\n40 € / 60 min\nCoaching individuel · Paris 12e · Bastille · 1,3 km\nAujourd’hui · Réservation immédiate\n08:30\n17:00\n19:00\nCoulée verte René-Dumont · En visioconférence · Prix de la séance\nProfil vérifié\nInès Haddad\n★ 5,0 (38)\nBoxe\n60 € / 60 min\nCoaching individuel · Paris 20e · Ménilmontant · 1,8 km\nAujourd’hui · Réservation immédiate\n09:30\n16:00\n18:30\nClub Ménilmontant · Prix de la séance\nProfil vérifié\nCamille Laurent\n★ 4,9 (57)\nYoga\n48 € / 60 min\nCoaching individuel · Paris 10e · Canal Saint-Martin · 2,1 km\nAujourd’hui · Réservation immédiate\n10:00\n16:00\n18:00\nAtelier du Canal · Chez le client · Prix de la séance\nProfil vérifié\nLucas Bernard\n★ 4,8 (109)\nMusculation\n55 € / 60 min\nCoaching individuel · Paris 9e · Saint-Georges · 3,5 km\nAujourd’hui · Réservation immédiate\n11:00\n17:00\n19:30\nAtelier Force · En visioconférence · Prix de la séance\nProfil vérifié\nSarah Dubois\n★ 5,0 (42)\nPilates\n45 € / 60 min\nCoaching individuel · Paris 15e · Commerce · 5,2 km\nAujourd’hui · Réservation immédiate\n09:00\n11:00\n18:30\nStudio du Commerce · En visioconférence · Prix de la séance\nDes coachs indépendants. Du temps pour vous.\n\nDémo · profils et créneaux fictifs\nM’alerter de nouvelles disponibilités\nExplorer\nFavoris\nSéances\nMon espace",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-profile_coach_0",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=profile&coach=0&offer=0%3Asolo&date=2026-12-22&flexible=1",
+    "text": "Votre coach\nProfil vérifié\n★ 4,9 · 86 avis\nThomas Martin\nPartager ce profil\nComparer ce coach\nPréparation physique · Paris 11e · Voltaire\nVotre prochain créneau · mar. 22 déc. à 10:00\nCoaching individuel · 50 €\n« Reprendre, progresser, se surprendre. »\nRenforcement\nPerte de poids\nRemise en forme\n8 ans\nd’expérience\n324\nséances réalisées\n50 €\nles 60 minutes\nVotre objectif, votre rythme.\nConsultez l’approche du coach avant votre séance.\nVotre accompagnement\nCoaching individuel · 50 €\nCoaching duo · 70 €\nVotre prochain moment\ndécembre 2026\nmar\n22\nmer\n23\njeu\n24\nven\n25\nsam\n26\ndim\n27\nlun\n28\nmardi 22 décembre · 60 min · Heure de Paris\n10:00\n16:00\n18:30\nFaire connaissance\nOn part de là où vous en êtes. Je construis des séances variées pour retrouver de la force et de l’énergie, sans pression de performance. Du premier footing à votre prochain défi, on avance ensemble.\nUne séance avec Thomas\nUn point sur votre objectif, un échauffement progressif, puis du renforcement adapté. Vous repartez avec des repères simples pour progresser entre les séances.\nOù on se retrouve\nSquare Maurice-Gardette\nParc · 2 rue du Général-Blaise, 75011 Paris\nSquare Maurice-Gardette\nStudio · 2 rue du Général-Blaise, 75011 Paris\nChez le client\nDomicile · Paris 11e · Voltaire · rayon 3 km · déplacement inclus\nEntre de bonnes mains\nIdentité et justificatifs vérifiés\nBPJEPS Activités de la forme\nLangues : Français, anglais\nLes vérifications et avis de ce prototype sont fictifs.\nRéserver l’esprit libre\nAnnulation gratuite jusqu’à 24 h avant la séance.\nSuivre ses disponibilités\nVoir les avis et réponses\nSignaler ce profil\n50 €\nla séance\nChoisir mon créneau",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-bookings",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=bookings",
+    "text": "partant\nVos rendez-vous\navec vous-même.\nOn garde le rythme.\nÀ venir\nPassées\nVotre prochain moment vous attend.\nTrouvez un coach qui vous correspond et réservez votre séance.\nExplorer les coachs\nExplorer\nFavoris\nSéances\nMon espace",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-favorites",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=favorites",
+    "text": "partant\nLes bons liens\nse gardent.\nVos coachs, leurs prochains créneaux.\nVotre équipe commence ici\nUn coach vous plaît ? Touchez le cœur pour le retrouver ici, avec ses prochaines disponibilités.\nExplorer les coachs\nExplorer\nFavoris\nSéances\nMon espace",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-messages",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=messages",
+    "text": "Mes messages\nGardons le lien.\nTous vos échanges avec une personne, dans une seule conversation.\nRechercher une conversation\nSarah Dubois\nCommencer la conversation\n1 séance",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=notifications",
+    "text": "Vos notifications\nTout est à jour.\nVos réservations et leurs changements apparaîtront ici.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-account",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=account",
+    "text": "partant\nBonjour, Alex.\nVos envies évoluent. Partant aussi.\nMES ÉCHANGES\nMes messages\nMes notifications\nMES PRÉFÉRENCES\nVOTRE POINT DE DÉPART\nMe remettre en forme\nToutes les pratiques · Paris 11e\nJusqu’à 80 € · 10 km\nAjuster mes préférences\nMes alertes de disponibilité\nLes créneaux que vous souhaitez retrouver\nCompte & notifications\nCoordonnées et préférences de notification\nAIDE & CONFIANCE\nAide & mes demandes\nUne question, un imprévu ou une annulation\nConfidentialité\nMes données et mes choix\nConfiance & sécurité\nPasser côté coach\nAccéder à votre activité professionnelle\nMe déconnecter\nÀ propos de ce prototype\nExplorer\nFavoris\nSéances\nMon espace",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-privacy-native",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=privacy-native",
+    "text": "Confidentialité\nCONFIDENTIALITÉ\nVos données.\nVos choix.\nRetrouvez les informations utiles et gardez la main sur votre compte.\nComment Partant utilise mes données\nLire la notice de confidentialité\nConditions d’utilisation\nVos réglages\nModifier mes informations\nGérer mes notifications\nVos données\nL’export rassemble les données disponibles dans votre espace. Il ne comprend pas tous les journaux techniques ni les fichiers de justificatifs. Pour une demande d’accès complète, contactez-nous ci-dessous.\nExporter mes données\nFaire une demande sur mes données\nAccès, rectification, effacement ou autre question\nSuivre mes demandes\nSupprimer mon compte",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-390-support-native",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=support-native",
+    "text": "Mes demandes\nOn suit\nvotre demande.\nLes réponses et décisions restent accessibles ici.\nCréer une demande",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-coach",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=coach&tab=agenda",
+    "text": "partant coach\nMessages\nNotifications\nVotre agenda\n+ Rendez-vous\n+ Indisponibilité\ndécembre 2026\nmar\n22\nmer\n23\njeu\n24\nven\n25\nsam\n26\ndim\n27\nlun\n28\nMes rendez-vous\nAucune réservation pour le moment.\nMes disponibilités\nConfigurer\n09:00–21:00\n2 offres associées\nMes cours en groupe\nDates, inscriptions et places disponibles\nGérer les départs réservables\nFermer ou rouvrir un départ\nAgenda\nClients\nActivité\nRéglages",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_profile",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=profile",
+    "text": "Votre profil\nVOS RÉGLAGES\nNom public\nDiscipline principale\nPréparation physique\nGérer mes pratiques et leurs justificatifs\nVotre approche\nAnnées d’expérience\nDiplômes et certifications\nLangues parlées\nVotre photographie\nImporter votre photo\nJPEG, PNG ou WebP · 600 Ko maximum.\nVotre phrase d’introduction\nVotre méthode\nSpécialités (séparées par des virgules)\nQuartier / secteur\nParis 11e · Voltaire\nEnregistrer",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_offers",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=offers",
+    "text": "Séances & tarifs\nAssocier mes séances aux disponibilités\nCoaching individuel\n60 min · Individuel · 50 € · Active\nCoaching duo\n60 min · Duo · 70 € · Active\nNouvelle offre",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_places",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=places",
+    "text": "Lieux & déplacements\nVos lieux de séance\nEnregistrez les lieux où vous exercez, puis associez-les à vos séances et tarifs.\nSquare Maurice-Gardette\nParc · 2 rue du Général-Blaise, 75011 Paris\nSquare Maurice-Gardette\nStudio · 2 rue du Général-Blaise, 75011 Paris\nChez le client\nParis 11e · Voltaire · chez le client\nParc\nNom du lieu\nCe lieu et son adresse seront visibles dans votre offre publiée. Renseignez uniquement un lieu que vous souhaitez rendre public.\nLes suggestions d’adresse sont fournies par l’IGN à partir de votre saisie.\nAdresse du lieu\nAdresse localisée sur la carte.\nAccès et consignes\nCes consignes sont communiquées après la réservation.\nRetirer ce lieu\nAjouter un lieu\nSuggestions pour votre spécialité · tous les types restent disponibles.\n+ Salle de musculation\n+ Parc\n+ Domicile\nType de lieu\nSalle de musculation\nAjouter ce type de lieu\nEnregistrer les lieux\nAssocier mes lieux à mes séances",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_schedule",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=schedule",
+    "text": "Disponibilités\nSemaine habituelle\nVos horaires se répètent chaque semaine. Choisissez un jour pour les modifier.\nLundi\n1 plage · de 09:00–21:00\nMardi\n1 plage · de 09:00–21:00\nMercredi\n1 plage · de 09:00–21:00\nJeudi\n1 plage · de 09:00–21:00\nVendredi\n1 plage · de 09:00–21:00\nSamedi\n1 plage · de 09:00–21:00\nDimanche\nAucune disponibilité\nModifier une seule date\nUn changement ponctuel sans modifier votre semaine habituelle.\nEnregistrer les modifications",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_documents",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=documents",
+    "text": "Documents & vérification\nDOCUMENTS & VÉRIFICATIONS\nVotre dossier coach.\nAjoutez vos pièces, puis envoyez vos pratiques à l’équipe pour vérification.\nSimulation : utilisez uniquement des références fictives.\nVos pratiques sont validées\nVous pouvez retrouver vos justificatifs et leur validité ci-dessous.\n1 validée · 0 en vérification · 0 à préparer\nVos pratiques et votre statut\nPréparation physique\n1. Vos pièces communes\nIdentité et assurance · 2 sur 2 ajoutées. Un seul dépôt pour toutes vos pratiques.\nIdentité\nDocument ajouté · privé\nAssurance professionnelle\nDocument ajouté · privé\n2. Vos qualifications par pratique\nUn document peut couvrir plusieurs pratiques. Ouvrez une pratique pour compléter ou consulter ses pièces.\nPréparation physique\nValidée\nL’équipe vérifiera que vos qualifications couvrent cette pratique et les publics accompagnés.\nProfil de démonstration initial.\nDiplôme ou certification\nDiplôme ou certification · Pièce ajoutée\nCarte professionnelle\nCarte professionnelle · Pièce ajoutée\nCette pratique peut être proposée une fois votre profil publié et vos créneaux ouverts.\nTous mes documents\n4 documents · consulter, réutiliser ou remplacer\nVos justificatifs restent privés. Seuls vous et l’équipe habilitée pouvez les consulter.\nConfidentialité de mes documents\nBesoin d’aide pour mon dossier",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_payout",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=payout",
+    "text": "Paiements & versements\nVOS RÉGLAGES\nNom professionnel de démonstration\nE-mail de contact fictif\nAdresse professionnelle fictive\nStatut professionnel\nEntreprise individuelle\nCompte de versement\nLe rattachement de votre banque et de votre IBAN sera disponible à l’activation des paiements sécurisés.\nVersements activés · compte de test\nCommission par réservation\n15 %\nAbonnement\n0 €\nVersement\nAprès la séance\nEnregistrer\nAucune donnée bancaire réelle. Les paiements réels restent reportés.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_calendars",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=calendars",
+    "text": "Agendas connectés\nUn planning.\nTous vos agendas.\nGoogle Calendar\nDisponible avec un compte coach connecté. Les événements de démonstration ci-dessous restent locaux.\nApple Calendar\nDans le détail d’une séance, touchez « Ajouter au calendrier », puis confirmez l’ajout dans votre calendrier Apple.\nL’ajout est à votre initiative ; les changements ultérieurs ne sont pas synchronisés avec iCloud.\nOutlook\nBranchement prévu dans une prochaine étape.\nAjouter une indisponibilité\nUn rendez-vous personnel ou une absence.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-config_section_notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=notifications",
+    "text": "Notifications\nSur votre téléphone\nAucun envoi externe en démonstration.\nVos séances\nNouvelles réservations\nModifications et annulations\nRappels de séance\nVos échanges\nMessages privés\nAvis et suivi de vos demandes\nVos préférences sont enregistrées automatiquement. L’historique reste disponible dans Partant.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-messages",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=messages",
+    "text": "Mes messages\nLa conversation commence ici.\nTous vos échanges avec une personne, dans une seule conversation.\nVos échanges apparaîtront après une première réservation.\nAgenda\nClients\nActivité\nRéglages",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-390-notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=notifications",
+    "text": "Vos notifications\nTout est à jour.\nVos réservations et leurs changements apparaîtront ici.\nAgenda\nClients\nActivité\nRéglages",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-explore",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=explore",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nExplorer\nAide\nA\nAlex\npartant\nParis 11e\nOn bouge quand ?\nTrouvez votre coach. Réservez votre moment.\nProchainement\nAujourd’hui\nCe soir\nDemain\nDate & heure\nRetrouver votre coach\nSarah Dubois\nTout\nRunning\nPilates\nMusculation\nBoxe\nYoga\nAutres\nTous\nIndividuel\nDuo\nGroupe\nDes coachs, tout près.\n6 disponibles · prochains créneaux\nTrier\nProfil vérifié\nThomas Martin\n★ 4,9 (86)\nPréparation physique\n50 € / 60 min\nCoaching individuel · Paris 11e · Voltaire · 0,8 km\nAujourd’hui · Réservation immédiate\n10:00\n16:00\n18:30\nSquare Maurice-Gardette · Chez le client · Prix de la séance\n+ Comparer\nProfil vérifié\nIdriss Benali\n★ 4,9 (63)\nRunning\n40 € / 60 min\nCoaching individuel · Paris 12e · Bastille · 1,3 km\nAujourd’hui · Réservation immédiate\n08:30\n17:00\n19:00\nCoulée verte René-Dumont · En visioconférence · Prix de la séance\n+ Comparer\nProfil vérifié\nInès Haddad\n★ 5,0 (38)\nBoxe\n60 € / 60 min\nCoaching individuel · Paris 20e · Ménilmontant · 1,8 km\nAujourd’hui · Réservation immédiate\n09:30\n16:00\n18:30\nClub Ménilmontant · Prix de la séance\n+ Comparer\nProfil vérifié\nCamille Laurent\n★ 4,9 (57)\nYoga\n48 € / 60 min\nCoaching individuel · Paris 10e · Canal Saint-Martin · 2,1 km\nAujourd’hui · Réservation immédiate\n10:00\n16:00\n18:00\nAtelier du Canal · Chez le client · Prix de la séance\n+ Comparer\nProfil vérifié\nLucas Bernard\n★ 4,8 (109)\nMusculation\n55 € / 60 min\nCoaching individuel · Paris 9e · Saint-Georges · 3,5 km\nAujourd’hui · Réservation immédiate\n11:00\n17:00\n19:30\nAtelier Force · En visioconférence · Prix de la séance\n+ Comparer\nProfil vérifié\nSarah Dubois\n★ 5,0 (42)\nPilates\n45 € / 60 min\nCoaching individuel · Paris 15e · Commerce · 5,2 km\nAujourd’hui · Réservation immédiate\n09:00\n11:00\n18:30\nStudio du Commerce · En visioconférence · Prix de la séance\n+ Comparer\nDes coachs indépendants. Du temps pour vous.\n\nDémo · profils et créneaux fictifs\nM’alerter de nouvelles disponibilités",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-profile_coach_0",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=profile&coach=0&offer=0%3Asolo&date=2026-12-22&flexible=1",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nVotre coach\nAide\nA\nAlex\nVotre coach\nProfil vérifié\n★ 4,9 · 86 avis\nThomas Martin\nPartager ce profil\nComparer ce coach\nPréparation physique · Paris 11e · Voltaire\nVotre prochain créneau · mar. 22 déc. à 10:00\nCoaching individuel · 50 €\n« Reprendre, progresser, se surprendre. »\nRenforcement\nPerte de poids\nRemise en forme\n8 ans\nd’expérience\n324\nséances réalisées\n50 €\nles 60 minutes\nVotre objectif, votre rythme.\nConsultez l’approche du coach avant votre séance.\nFaire connaissance\nOn part de là où vous en êtes. Je construis des séances variées pour retrouver de la force et de l’énergie, sans pression de performance. Du premier footing à votre prochain défi, on avance ensemble.\nUne séance avec Thomas\nUn point sur votre objectif, un échauffement progressif, puis du renforcement adapté. Vous repartez avec des repères simples pour progresser entre les séances.\nOù on se retrouve\nSquare Maurice-Gardette\nParc · 2 rue du Général-Blaise, 75011 Paris\nSquare Maurice-Gardette\nStudio · 2 rue du Général-Blaise, 75011 Paris\nChez le client\nDomicile · Paris 11e · Voltaire · rayon 3 km · déplacement inclus\nEntre de bonnes mains\nIdentité et justificatifs vérifiés\nBPJEPS Activités de la forme\nLangues : Français, anglais\nLes vérifications et avis de ce prototype sont fictifs.\nRéserver l’esprit libre\nAnnulation gratuite jusqu’à 24 h avant la séance.\n50 € / 60 min\nSquare Maurice-Gardette · Chez le client\nVotre accompagnement\nCoaching individuel · 50 €\nCoaching duo · 70 €\nVotre prochain moment\ndécembre 2026\nmar\n22\nmer\n23\njeu\n24\nven\n25\nsam\n26\ndim\n27\nlun\n28\nmardi 22 décembre · 60 min · Heure de Paris\n10:00\n16:00\n18:30\n50 €\nla séance\nChoisir mon créneau\nSuivre ses disponibilités\nVoir les avis et réponses\nSignaler ce profil",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-bookings",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=bookings",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMes séances\nAide\nA\nAlex\npartant\nVos rendez-vous\navec vous-même.\nOn garde le rythme.\nÀ venir\nPassées\nVotre prochain moment vous attend.\nTrouvez un coach qui vous correspond et réservez votre séance.\nExplorer les coachs",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-favorites",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=favorites",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMes favoris\nAide\nA\nAlex\npartant\nLes bons liens\nse gardent.\nVos coachs, leurs prochains créneaux.\nVotre équipe commence ici\nUn coach vous plaît ? Touchez le cœur pour le retrouver ici, avec ses prochaines disponibilités.\nExplorer les coachs",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-messages",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=messages",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMessages\nAide\nA\nAlex\nMes messages\nGardons le lien.\nTous vos échanges avec une personne, dans une seule conversation.\nRechercher une conversation\nSarah Dubois\nCommencer la conversation\n1 séance\nVOS ÉCHANGES\nUne personne. Un fil.\nChoisissez une conversation pour retrouver vos échanges et vos séances.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=notifications",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nNotifications\nAide\nA\nAlex\nVos notifications\nTout est à jour.\nVos réservations et leurs changements apparaîtront ici.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-account",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=account",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMon espace\nAide\nA\nAlex\npartant\nBonjour, Alex.\nVos envies évoluent. Partant aussi.\nMES ÉCHANGES\nMes messages\nMes notifications\nMES PRÉFÉRENCES\nVOTRE POINT DE DÉPART\nMe remettre en forme\nToutes les pratiques · Paris 11e\nJusqu’à 80 € · 10 km\nAjuster mes préférences\nMes alertes de disponibilité\nLes créneaux que vous souhaitez retrouver\nCompte & notifications\nCoordonnées et préférences de notification\nAIDE & CONFIANCE\nAide & mes demandes\nUne question, un imprévu ou une annulation\nConfidentialité\nMes données et mes choix\nConfiance & sécurité\nPasser côté coach\nAccéder à votre activité professionnelle\nMe déconnecter\nÀ propos de ce prototype",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-privacy-native",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=privacy-native",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nConfidentialité\nAide\nA\nAlex\nConfidentialité\nCONFIDENTIALITÉ\nVos données.\nVos choix.\nRetrouvez les informations utiles et gardez la main sur votre compte.\nComment Partant utilise mes données\nLire la notice de confidentialité\nConditions d’utilisation\nVos réglages\nModifier mes informations\nGérer mes notifications\nVos données\nL’export rassemble les données disponibles dans votre espace. Il ne comprend pas tous les journaux techniques ni les fichiers de justificatifs. Pour une demande d’accès complète, contactez-nous ci-dessous.\nExporter mes données\nFaire une demande sur mes données\nAccès, rectification, effacement ou autre question\nSuivre mes demandes\nSupprimer mon compte",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "client-1440-support-native",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=support-native",
+    "text": "partant\nVotre espace sport\nExplorer\nFavoris\nMes séances\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMes demandes\nAide\nA\nAlex\nMes demandes\nOn suit\nvotre demande.\nLes réponses et décisions restent accessibles ici.\nCréer une demande",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-coach",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=coach&tab=agenda",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nAgenda\nAide\nTM\nThomas Martin\nVOTRE SEMAINE\nVos rendez-vous de la semaine.\n0 rendez-vous · Horaires de Paris\nDisponibilités\nIndisponibilité\n+ Rendez-vous\n‹\n›\n21 décembre — 27 décembre 2026\nAujourd’hui\nLUN.\n21\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nMAR.\n22\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nMER.\n23\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nJEU.\n24\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nVEN.\n25\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nSAM.\n26\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\n09:00–21:00\nDIM.\n27\nAucun RDV\nMES RENDEZ-VOUS\nAucune réservation pour le moment.\nMES DISPONIBILITÉS\nNon définies\nmardi 22 décembre\nHoraires issus de votre semaine habituelle.\nLes plages indiquent vos horaires configurés. Les réservations tiennent aussi compte de vos offres, des occupations et de vos règles.\nModifier cette date\nDéparts réservables\nVoir les créneaux de\nCoaching individuel · 60 min · 50 €\n10:00\n16:00\n18:30\nFermer un départ le retire de toutes vos offres. Les séances déjà réservées restent confirmées.\n+ Rendez-vous direct\n+ Indisponibilité\nAgendas connectés",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_profile",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=profile",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nVotre profil\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nVOS RÉGLAGES\nNom public\nDiscipline principale\nPréparation physique\nGérer mes pratiques et leurs justificatifs\nVotre approche\nAnnées d’expérience\nDiplômes et certifications\nLangues parlées\nVotre photographie\nImporter votre photo\nJPEG, PNG ou WebP · 600 Ko maximum.\nVotre phrase d’introduction\nVotre méthode\nSpécialités (séparées par des virgules)\nQuartier / secteur\nParis 11e · Voltaire\nEnregistrer",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_offers",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=offers",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nSéances & tarifs\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nAssocier mes séances aux disponibilités\nCoaching individuel\n60 min · Individuel · 50 € · Active\nCoaching duo\n60 min · Duo · 70 € · Active\nNouvelle offre",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_places",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=places",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nLieux & déplacements\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nVos lieux de séance\nEnregistrez les lieux où vous exercez, puis associez-les à vos séances et tarifs.\nSquare Maurice-Gardette\nParc · 2 rue du Général-Blaise, 75011 Paris\nSquare Maurice-Gardette\nStudio · 2 rue du Général-Blaise, 75011 Paris\nChez le client\nParis 11e · Voltaire · chez le client\nParc\nNom du lieu\nCe lieu et son adresse seront visibles dans votre offre publiée. Renseignez uniquement un lieu que vous souhaitez rendre public.\nLes suggestions d’adresse sont fournies par l’IGN à partir de votre saisie.\nAdresse du lieu\nAdresse localisée sur la carte.\nAccès et consignes\nCes consignes sont communiquées après la réservation.\nRetirer ce lieu\nAjouter un lieu\nSuggestions pour votre spécialité · tous les types restent disponibles.\n+ Salle de musculation\n+ Parc\n+ Domicile\nType de lieu\nSalle de musculation\nAjouter ce type de lieu\nEnregistrer les lieux\nAssocier mes lieux à mes séances",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_schedule",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=schedule",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nDisponibilités\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nSemaine habituelle\nVos horaires se répètent chaque semaine. Choisissez un jour pour les modifier.\nLundi\n1 plage · de 09:00–21:00\nMardi\n1 plage · de 09:00–21:00\nMercredi\n1 plage · de 09:00–21:00\nJeudi\n1 plage · de 09:00–21:00\nVendredi\n1 plage · de 09:00–21:00\nSamedi\n1 plage · de 09:00–21:00\nDimanche\nAucune disponibilité\nVotre semaine, jour par jour.\nChoisissez un jour pour voir ou modifier ses plages.\nModifier une seule date\nUn changement ponctuel sans modifier votre semaine habituelle.\nEnregistrer les modifications",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_documents",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=documents",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nDocuments & vérification\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nDOCUMENTS & VÉRIFICATIONS\nVotre dossier coach.\nAjoutez vos pièces, puis envoyez vos pratiques à l’équipe pour vérification.\nSimulation : utilisez uniquement des références fictives.\nVos pratiques sont validées\nVous pouvez retrouver vos justificatifs et leur validité ci-dessous.\n1 validée · 0 en vérification · 0 à préparer\nVos pratiques et votre statut\nPréparation physique\n1. Vos pièces communes\nIdentité et assurance · 2 sur 2 ajoutées. Un seul dépôt pour toutes vos pratiques.\nIdentité\nDocument ajouté · privé\nAssurance professionnelle\nDocument ajouté · privé\n2. Vos qualifications par pratique\nUn document peut couvrir plusieurs pratiques. Ouvrez une pratique pour compléter ou consulter ses pièces.\nPréparation physique\nValidée\nL’équipe vérifiera que vos qualifications couvrent cette pratique et les publics accompagnés.\nProfil de démonstration initial.\nDiplôme ou certification\nDiplôme ou certification · Pièce ajoutée\nCarte professionnelle\nCarte professionnelle · Pièce ajoutée\nCette pratique peut être proposée une fois votre profil publié et vos créneaux ouverts.\nTous mes documents\n4 documents · consulter, réutiliser ou remplacer\nVos justificatifs restent privés. Seuls vous et l’équipe habilitée pouvez les consulter.\nConfidentialité de mes documents\nBesoin d’aide pour mon dossier",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_payout",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=payout",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nPaiements & versements\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nVOS RÉGLAGES\nNom professionnel de démonstration\nE-mail de contact fictif\nAdresse professionnelle fictive\nStatut professionnel\nEntreprise individuelle\nCompte de versement\nLe rattachement de votre banque et de votre IBAN sera disponible à l’activation des paiements sécurisés.\nVersements activés · compte de test\nCommission par réservation\n15 %\nAbonnement\n0 €\nVersement\nAprès la séance\nEnregistrer\nAucune donnée bancaire réelle. Les paiements réels restent reportés.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_calendars",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=calendars",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nAgendas connectés\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nUn planning.\nTous vos agendas.\nGoogle Calendar\nDisponible avec un compte coach connecté. Les événements de démonstration ci-dessous restent locaux.\nApple Calendar\nDans le détail d’une séance, touchez « Ajouter au calendrier », puis confirmez l’ajout dans votre calendrier Apple.\nL’ajout est à votre initiative ; les changements ultérieurs ne sont pas synchronisés avec iCloud.\nOutlook\nBranchement prévu dans une prochaine étape.\nAjouter une indisponibilité\nUn rendez-vous personnel ou une absence.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-config_section_notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=config&section=notifications",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nRéglages coach\nAide\nTM\nThomas Martin\nNotifications\nVOTRE OFFRE\nProfil & présentation\nSéances & tarifs\nLieux & déplacements\nVOTRE ORGANISATION\nDisponibilités\nRéservations & annulations\nAgendas connectés\nPréparer vos clients\nVOTRE COMPTE PROFESSIONNEL\nDocuments & vérifications\nPaiements & versements\nPréférences de notification\nSur votre téléphone\nAucun envoi externe en démonstration.\nVos séances\nNouvelles réservations\nModifications et annulations\nRappels de séance\nVos échanges\nMessages privés\nAvis et suivi de vos demandes\nVos préférences sont enregistrées automatiquement. L’historique reste disponible dans Partant.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-messages",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=messages",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nMessages\nAide\nTM\nThomas Martin\nMes messages\nLa conversation commence ici.\nTous vos échanges avec une personne, dans une seule conversation.\nVos échanges apparaîtront après une première réservation.\nVOS ÉCHANGES\nUne personne. Un fil.\nChoisissez une conversation pour retrouver vos échanges et vos séances.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "coach-1440-notifications",
+    "url": "http://127.0.0.1:8081/?data=preview&surface=web&view=notifications",
+    "text": "partant\nEspace coach\nAgenda\nClients\nActivité\nRéglages\nÉCHANGES\nMessages\nNotifications\nDémonstration · données fictives\nLe sport, à portée de séance.\nNotifications\nAide\nTM\nThomas Martin\nVos notifications\nTout est à jour.\nVos réservations et leurs changements apparaîtront ici.",
+    "overflow": false,
+    "errors": []
+  }
+]

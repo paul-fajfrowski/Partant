@@ -1,4 +1,6 @@
 # Netlify/Cloudflare Pages syntax; configure equivalent headers on other hosts.
+# build:production replaces the CSP with script hashes for that exact export.
+# Deploy the generated _headers, not this source template.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
