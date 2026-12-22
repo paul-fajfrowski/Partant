@@ -1,6 +1,6 @@
 # Partant — corrections de l’audit de décembre
 
-22 décembre 2026. Changements locaux sur la base `3889bd8`, après autorisation de Paul de mettre en œuvre les recommandations. Source produit commune : `apps/mobile`. Le prototype HTML archivé, les comptes réels et les données du serveur n’ont pas été modifiés. Aucun achat, déploiement, publication ou push Git dans cette intervention.
+22 décembre 2026. Changements sur la base `3889bd8`, après autorisation de Paul de mettre en œuvre les recommandations. Source produit commune : `apps/mobile`. Le prototype HTML archivé, les comptes réels et les données du serveur n’ont pas été modifiés. Corrections et preuves poussées sur GitHub `main` dans le commit `3a25dc7e433610b46c185e59d6af1a0d787f3d12`. Aucun achat ni déploiement. Paul a ensuite précisé qu’il ne souhaite pas publier pour le moment : WebApp en ligne et TestFlight sont reportés.
 
 ## Résultat et périmètre
 
@@ -101,7 +101,9 @@ Les B01–B05, B07–B09 et V01 de l’audit restent ouverts, avec B06/N04/N05 p
 
 ## Reprise par le collègue
 
-Lire ce document, le [contexte partagé](CONTEXTE_PARTAGE_PARTANT.md), puis l’[audit de référence](audit-complet-partant-2026-12-22.md). Le code de cette livraison est local tant qu’aucun commit/push ne l’identifie ; un clone GitHub ne reçoit pas automatiquement ces modifications.
+Lire ce document, le [contexte partagé](CONTEXTE_PARTAGE_PARTANT.md), puis l’[audit de référence](audit-complet-partant-2026-12-22.md). Le code et les preuves de cette livraison sont sur GitHub `main`, commit `3a25dc7`. Récupérer `main` dans une copie propre, puis reconstruire l’application : un push ne met pas à jour un binaire iPhone déjà installé.
+
+Le premier contrôle GitHub de ce commit ([exécution 29](https://github.com/paul-fajfrowski/Partant/actions/runs/51045058517)) a échoué avant les tests : `ubuntu-latest` sélectionnait Ubuntu 26.04, non pris en charge par Playwright 1.58.2. Le workflow est maintenant fixé sur Ubuntu 24.04, pris en charge par cette version. Les résultats locaux ci-dessus restent distincts des résultats CI ; le contrôle des huit avis racines de dépendances reste bloquant et n’est pas désactivé. Aucun hébergement, certificat de distribution ou canal TestFlight n’a été créé.
 
 Utiliser Node selon `.nvmrc`, `npm --prefix apps/mobile ci` et `npm --prefix tools/qa ci` ; laisser le postinstall appliquer les correctifs. Environnement de cette recette : Node 24.24.0 disponible, alors que `.nvmrc` indique 24.19.0. Ne pas afficher ni versionner les `.env`, clés Apple et fichiers OAuth.
 

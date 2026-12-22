@@ -32,7 +32,7 @@ Coach : dossier professionnel, offres/tarifs, lieux, plages choisies librement, 
 
 ## État vérifié le 22 décembre 2026
 
-Référence GitHub : https://github.com/paul-fajfrowski/Partant — main `3889bd8` du 13 octobre. Livraison produit 38 précédemment poussée ; corrections F01/F02 intégrées ensuite. Branche `feature/03-equipe-dossiers`, dernier commit `f121514`, encore séparée : tests et compte rendu de recette partielle du 15 octobre.
+Référence GitHub : https://github.com/paul-fajfrowski/Partant — corrections de décembre poussées sur main dans `3a25dc7` le 22 décembre, sur la base `3889bd8` du 13 octobre. Livraison produit 38 précédemment poussée ; corrections F01/F02 intégrées ensuite. Branche `feature/03-equipe-dossiers`, dernier commit `f121514`, encore séparée : tests et compte rendu de recette partielle du 15 octobre.
 
 Le périmètre UI/métier est avancé. Le paiement et les remboursements restent simulés. Paul confirme ne pas avoir créé de compte Stripe, acheté de domaine ou préparé d'adresse e-mail Partant.
 
@@ -40,7 +40,7 @@ Serveur de développement contrôlé : 2 membres équipe, 4 configurations coach
 
 Audit du 22 décembre : TypeScript et export web réussis ; 12 suites navigateur réussies ; 20 états responsive/axe sans anomalie détectée sur les règles exécutées ; 40 états de navigation capturés sans débordement/exception. Le second audit a obtenu un passage complet 49/49 métier/DOM. De nouveaux avis de sécurité ont été relevés. Aucun nouveau test iPhone physique ni encaissement réel réalisé dans ces audits.
 
-Après accord de Paul, corrections locales dans la source commune : [livraison 39](corrections-audit-39.md). Explorer plus compact, formules desktop lisibles, signal de non-lus client, dossier contextualisé, raisons de non-disponibilité des offres, titres/annonces/accès clavier, pagination du rendu et protection des scripts web préparée. Les versions compatibles des dépendances ont été actualisées ; plus d’avis critique remonté, mais huit avis racines restent ouverts et le contrôle de dépendances reste rouge. Les preuves et limites de la recette finale sont dans ce document. Aucun push Git ni déploiement de cette livraison : le collègue ne l’aura dans son clone qu’après une transmission explicite.
+Après accord de Paul, corrections dans la source commune : [livraison 39](corrections-audit-39.md). Explorer plus compact, formules desktop lisibles, signal de non-lus client, dossier contextualisé, raisons de non-disponibilité des offres, titres/annonces/accès clavier, pagination du rendu et protection des scripts web préparée. Les versions compatibles des dépendances ont été actualisées ; plus d’avis critique remonté, mais huit avis racines restent ouverts et le contrôle de dépendances reste rouge. Les preuves et limites de la recette finale sont dans ce document. Code et preuves poussés sur GitHub `main` (`3a25dc7`) : le collègue doit récupérer cette branche et reconstruire. Aucun déploiement. Paul a précisé ensuite qu’il ne souhaite pas publier pour le moment : hébergement web et TestFlight reportés, aucun compte ni canal de distribution créé. Le premier contrôle GitHub a échoué avant les tests sur Ubuntu 26.04 non supporté par Playwright ; runner fixé sur Ubuntu 24.04, sans désactiver le contrôle des dépendances.
 
 Recette finale des corrections : **50/50 suites métier/DOM, 13/13 suites navigateur**, suite 39 enrichie à 19 contrôles réussis, 20 états responsive/axe sans anomalie détectée sur les règles exécutées ; TypeScript, exports web/iOS Hermes et contrôle de séparation démo/production réussis. Cela ne remplace ni la recette physique ni la fermeture des prérequis publics.
 
@@ -58,7 +58,7 @@ Blocages prioritaires :
 7. Tester les push/Calendar réellement si ces intégrations sont proposées au lancement.
 8. Mesurer la capacité serveur, paginer les lectures chaudes et découpler les révisions selon les résultats. Le benchmark local synthétique et la pagination de rendu de décembre ne lèvent pas ce blocage.
 
-Les améliorations UX ci-dessus sont maintenant codées localement dans la source partagée, sans refonte de la DA ni changement des règles de planning. La recette sur appareil et le déploiement de l’export public restent à faire ; ne pas assimiler « codé » à « disponible pour les utilisateurs ».
+Les améliorations UX ci-dessus sont maintenant codées et poussées dans la source partagée, sans refonte de la DA ni changement des règles de planning. La recette sur appareil et le déploiement de l’export public restent à faire ; ne pas assimiler « codé » à « disponible pour les utilisateurs ».
 
 ## Sources et façon de rester alignés
 
@@ -66,7 +66,7 @@ Les améliorations UX ci-dessus sont maintenant codées localement dans la sourc
 - `ETAT_DU_PROJET.md` : transfert historique du 6 octobre, à compléter avec les documents suivants.
 - `docs/plan-reprise-features.md` : plan de recette par lot.
 - `docs/f02-auth-sessions.md` et, sur sa branche, `docs/f03-equipe-dossiers.md`.
-- `docs/audit-reprise-2026-12-22.md` : dernier audit local, non poussé au moment de ce document.
+- `docs/audit-reprise-2026-12-22.md` : audit de reprise, désormais versionné sur main.
 - `docs/audit-complet-partant-2026-12-22.md` et ses annexes : audit complémentaire, preuve de départ conservée.
 - `docs/corrections-audit-39.md` : changements autorisés ensuite, preuves et blocages restants.
 
